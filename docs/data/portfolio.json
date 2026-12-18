@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:18:04.709Z",
+  "generatedAt": "2026-12-18T16:25:45.835Z",
   "siteTitle": "Jack Portfolio",
   "tagline": "Live prices, news, and SEC filings across both portfolios",
   "portfolios": [
@@ -11,18 +11,18 @@
         "holdings": 10,
         "priced": 10,
         "up": 7,
-        "down": 3,
-        "newsCount": 64,
+        "down": 2,
+        "newsCount": 80,
         "filingsCount": 64,
         "topGainer": {
-          "symbol": "HOOD",
-          "changePct": 12.12
+          "symbol": "QBTS",
+          "changePct": 6.22
         },
         "topLoser": {
-          "symbol": "FRMI",
-          "changePct": -3.7
+          "symbol": "MSTR",
+          "changePct": -2.94
         },
-        "avgChangePct": 4.99
+        "avgChangePct": 1.3
       },
       "holdings": [
         {
@@ -33,11 +33,11 @@
           "cik": "0002071778",
           "weight": 27.28,
           "quote": {
-            "price": 2.08,
-            "prevClose": 2.16,
-            "changePct": -3.7,
-            "windowChangePct": -15.45,
-            "windowDays": 21,
+            "price": 2.09,
+            "prevClose": 2.08,
+            "changePct": 0.24,
+            "windowChangePct": -15.24,
+            "windowDays": 22,
             "spark": [
               2.46,
               2.06,
@@ -59,13 +59,28 @@
               2.02,
               2.04,
               2.16,
-              2.08
+              2.08,
+              2.085
             ],
-            "asOf": "2026-12-17T21:00:00.000Z",
+            "asOf": "2026-12-18T16:25:31.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "Form 144 Fermi Inc. For: 18 December By Investing.com - Investing.com India",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLUt5eUhNenhYbFRGbHRrRzUwV3l3U01oZWhWSTVwX1FDeDM0SU8wZUJQNFR4RmticlJGTWRSMWpZb0lmMTlCLWtnanFpRHV3V2drckpxTE1MN2pJS1RmMml6YzkzZXhPbHhRT0JXNDgyZzFjbWVGWDNtTjRjb2QyM3hyZzJLb3FQb1RGWVlvcVgtQW53NU9MMDdtaw?oc=5",
+              "source": "Investing.com India",
+              "publishedAt": "2026-12-18T11:36:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "FRMI Jan 2028 4.000 call (FRMI280121C00004000) interactive stock chart - Yahoo Finance UK",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41Um5acHd6VmlfU3E0dHo0NERfZkt2NktLaTVlclJiVnZROEZEdHlGMHQ0S3Q3bDhDNDRsWnhCZk45eGVKai11OVh1WThBaU1EM0xUZnVEQXVTa0VUaWFWLXZScUpYRVp1cW1fRmZ3?oc=5",
+              "source": "Yahoo Finance UK",
+              "publishedAt": "2026-12-18T11:13:33.000Z",
+              "kind": "news"
+            },
             {
               "title": "FRMI Feb 2027 6.000 put (FRMI270219P00006000) stock price, news, quote and history - Yahoo Finance UK",
               "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZDJvdzl4cVhKUE16elZLMUc1RmtPb1k3VlJKdzB4V0g2YjR1VHhDQkk5eVl6elExbXpKZFl3cTAzRDRyVmRvVkdEa29Hc1dGVDRPT1ZqdUxaODViOHNrQ2w2Ym02UQ?oc=5",
@@ -95,31 +110,17 @@
               "kind": "news"
             },
             {
-              "title": "FRMI Sep 2027 1.000 call (FRMI270917C00001000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCS1lhOGptdTM0WC1QVVZzZGsyYUJoUzlCRnpjTWpBY2ZORUE2eU5CWmc2aEl1Q0hEcE9DMG0zNkYwWjl6SzhXa1ZJbTZEUERNNGI4d296d3JYeUllNXdrcmJXVGtRb0VmdkVIc0huQURfX3lmcFE?oc=5",
+              "title": "FRMI Sep 2027 1.000 call (FRMI270917C00001000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GSVlRNWIwWlFqTkVnMWNYWnFjWTlDTktUbU1TTGhmYWxlZjZablAxcThZd0hJcDFBWFNCTU8zczh2SDdCRWhZZXhtMmRPbXdIM2F4dGo1TGVjTGxvV0ZSSHpKUzdiYkFNNU5ZV19vSlA?oc=5",
               "source": "Yahoo! Finance Canada",
-              "publishedAt": "2026-12-17T08:59:38.000Z",
+              "publishedAt": "2026-12-17T09:44:15.000Z",
               "kind": "news"
             },
             {
-              "title": "FRMI Sep 2027 1.000 call (FRMI270917C00001000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZW13TUhNVG1OVEZkSGppc1JVYnNSd2ZQdGc0Rmt5dUVhYTlJYUhQakZsbkNmQXJURnNoUzJ5US1wdnRuZ2haV0ExQkNNSzc1X1QtRmQwemZUZWVBYmVwUlp1S3JJQQ?oc=5",
-              "source": "Yahoo! Finance Canada",
-              "publishedAt": "2026-12-17T08:54:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "FRMI Jun 2027 8.000 call (FRMI270617C00008000) stock price, news, quote and history - Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKenFJa0R6WUpDQWJ3QW1WUGZKcGNNUG52U3pZYjVMbVI3TzRBMWxBUjd3RWR6eXpsOHlXc2ZxMDcwN2VwMnJNYVpzU0ZPQ3g5X3QwTFAzT3hrNjRRd0tRQUFoSDJXZw?oc=5",
-              "source": "Yahoo Finance UK",
-              "publishedAt": "2026-12-17T08:52:14.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "FRMI Sep 2027 1.000 call (FRMI270917C00001000) stock price, news, quote and history - Yahoo Finance UK",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pUUY5OGJreXVJazFHU1Y3bmp3QzJROVNlXzBRdDhTOE9EYU45dDRqWVM5ZUU1aUdkRGl1NDk2amNzRVhCV2hQWG9iX2NKRGxHeTY0MkRnX2plTTN2UmhTMkwwdXZyZw?oc=5",
-              "source": "Yahoo Finance UK",
-              "publishedAt": "2026-12-17T08:49:58.000Z",
+              "title": "FRMI Jun 2027 8.000 call (FRMI270617C00008000) stock historical prices and data - Yahoo Finance Australia",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4OEotbmdwZEM1NUdJLTcwcWRvNGlBRzlhaVVwTkNTUHFZSFJqU2NHMjNpby1MdDBYUHMxTUhnMGpzd1BpNUtGNl90WmtkU2hMaWJhc3haMTk3MUJROEpHRUVIajIzUlFXcXh6U0x6aS0?oc=5",
+              "source": "Yahoo Finance Australia",
+              "publishedAt": "2026-12-17T09:34:45.000Z",
               "kind": "news"
             }
           ],
@@ -214,11 +215,11 @@
           "cik": "0001050446",
           "weight": 14.54,
           "quote": {
-            "price": 58.8,
-            "prevClose": 53.63,
-            "changePct": 9.64,
-            "windowChangePct": -34.9,
-            "windowDays": 21,
+            "price": 57.07,
+            "prevClose": 58.8,
+            "changePct": -2.94,
+            "windowChangePct": -36.81,
+            "windowDays": 22,
             "spark": [
               90.32,
               86.13,
@@ -240,13 +241,21 @@
               59.05,
               56.76,
               53.63,
-              58.8
+              58.8,
+              57.07
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:43.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "MicroStrategy Buys More Bitcoin Under $48,000 Despite a $24 Billion Paper Loss - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kdlhxdkMzalRvME5aV2R1UGhGQy0zbHlKVFVkQTAyVloxMk5GLVZHTFc4OW1acGdyNzZqSGUybmtleHNacXdJVzRVYkFmTWdOc21tZ28xY3VpTnRSOTJubmF1NzJVVm5idWpFWEJmV3VtS2s?oc=5",
+              "source": "BeInCrypto",
+              "publishedAt": "2026-12-18T13:19:17.000Z",
+              "kind": "news"
+            },
             {
               "title": "Peter Schiff: Strategy (MSTR) Can't Survive Bitcoin Below $20K - CoinMarketCap",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG16LXZ1SnR4Sm9JcEQ5NUJTZGRnNmRBMmQybVluT2Y5NHJSbm5uYzlOT3NQNG1zOUFKVjQ2RXJuQ0ZaUlFVZmFsUjFTVFZpMURabkhBWGpCSWxDUEgzZEVWdzVpMGJrZWhqZXZCSXRPZ05kYjBZQ0d3VXQ3UUNZaFRrS3plRTRPY2pDaUZrYktFWUx6d2NPcg?oc=5",
@@ -294,13 +303,6 @@
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0ZhN2UxcE05RzNJX05YZ19IOUhJZGN3dzV5T3RwWFJSY2IwYy1DNHZ0RU1qaGlIckVuOHZtdVc0Mk10Rk95bWxsRjVHSGxUdW1fZnBEMjY4ajRMZXVnNVk4RG8wRnFTQVRvMmkyR0RlUEpKTHVoNF9BS0FxaGtnWEppZE0xUzhjam03bG5WcHRuWHZzaEhPVUgzVzE?oc=5",
               "source": "深潮TechFlow",
               "publishedAt": "2026-12-16T16:43:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "MSTR Stock Price Prediction 2026, 2027, 2030 – 2040: Can Strategy Inc Stock Reach $500? - Coinpedia",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmw1VllveENETFNwWHZxR1dTcmZIdkNKOVhuZGhpeTZfNWtTczNuZVh3czNuS0pXNG9GTDQ5MEdHdmZWZkd5TVY3bTkydTAzMmFXYS1McFl6T3luUXR4UTg2bHR4ZEFRcW1fU1RDRTktbDVWS1NCNm4tZkZfWTMyVzRnOWhCQkxnaUHSAY8BQVVfeXFMUDdWTkpabjREalZQS2NDcmRTNWxZTmpMa1RiWUJLSGRNanI2UnpWS3hDNVI5cWFzcGUzcGdiVk1pNDJzQXh1VWF1TTlqU0tZOUtQUE5qdm5VVTlHQkp2VkozQl9hZGF4dXUwVEpaRnhWR2lxay1Cb1hFTGpnWXdUTHMxZDBIUURMZVd2c1gwRkE?oc=5",
-              "source": "Coinpedia",
-              "publishedAt": "2026-12-16T05:58:22.000Z",
               "kind": "news"
             }
           ],
@@ -395,11 +397,11 @@
           "cik": "0001045810",
           "weight": 9.37,
           "quote": {
-            "price": 137.77,
-            "prevClose": 123.28,
-            "changePct": 11.75,
-            "windowChangePct": -8.74,
-            "windowDays": 21,
+            "price": 137.2,
+            "prevClose": 137.77,
+            "changePct": -0.42,
+            "windowChangePct": -9.12,
+            "windowDays": 22,
             "spark": [
               150.96,
               145.98,
@@ -421,9 +423,10 @@
               123.62,
               119.22,
               123.28,
-              137.77
+              137.77,
+              137.2
             ],
-            "asOf": "2026-12-17T21:00:00.000Z",
+            "asOf": "2026-12-18T16:25:43.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
@@ -432,56 +435,56 @@
               "title": "Nvidia braces for a year of government investigations and courtroom drama - The Washington Post",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjNlX05JQlZ0NUNzY1ZNSHJ5eUhZUlVlSkdtdnVEWGcwZEdpSldUMGdCRTlGUURNUm4zdmttTExGeHdmdkZNZEZRUEtWUGxwaUZjZnA1VjF0cjJtRGhuU3B6MUpOdng1M1Azd1NYbko4TnByY2ZMVWppQVU3Qi1NaVh2ZU9HdjRiLVpPVk9HMWk1Zk0wUUVORl9GVDF4R2NfNUpkUDVHdDljcWVWTVNmd0tSNkc?oc=5",
               "source": "The Washington Post",
-              "publishedAt": "2026-12-18T10:10:23.000Z",
+              "publishedAt": "2026-12-18T16:02:37.000Z",
               "kind": "news"
             },
             {
-              "title": "Nevada’s Cortez Masto presses Commerce Secretary Lutnick during Senate hearing on AI chip national security - Las Vegas Sun",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWVGbEFzcURLUWppZDlxWjY5N2dxcDIzSFhPaE10ZkdGLUx2NldNWmwtWUtKSl9QbXFIaWhyVlZpQ3E2emJJbjhHd0txYWNBT2hJR3pYT2xKbnl6bzZpYVVBSmhxM2l6X3p3MHdOcWtTYzAwbktLNnZqVU5KRlZmRWZKVlZPaVg3N1lKTXVpbkViejZLZkJR?oc=5",
-              "source": "Las Vegas Sun",
-              "publishedAt": "2026-12-18T10:00:00.000Z",
+              "title": "Dan Ives Says Nvidia's 'Jensen Scandal' Isn't Over. Huang Faces A Crucial CES 2027 Test - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnZQVGl2Wml4MGhOWmpmcUpOeV9aQXFSS005ZEl6RVhuSE5aSE5rbDJBd04tOTVVLU9rN1M0blpmYkFKcS0xaTk2eXA1eTZTcHBtWUdQQ0tKTUt1SDRWcEZzRXZIWXg4UHZQMnVCTlRmSEpOc3hORERlNG4wRDIteVNCQ2dmS0lhd01BaHpUVmdVWHRJeklCMzBLWQ?oc=5",
+              "source": "Benzinga",
+              "publishedAt": "2026-12-18T15:59:00.000Z",
               "kind": "news"
             },
             {
-              "title": "NVIDIA stock rating reiterated by Raymond James amid China chip probe - Investing.com",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmRhaDZFNnhhSFBOYmdFa1NlaW9vVFN5RU5ROXJKbHJSbzdqbm5SbEI2bElJUXlPUmNaTWpBcnlzMU1UbC1JdXVVVWYzYzgta2VvVmRpVFg1RFVxcGpOQTlST2VjdDBrTWZpZl9iV3kzR1h5ZEExRzgtd25fYWNmOFU4d0JwZm9KR2xiU2FVejk0bzI3RTZlSWhMa2pRVkJqU25KTUJGY2tDUjhTYjFUNjExZkEwUUZuam1TTjZTT01Kc2x6aFR0RA?oc=5",
-              "source": "Investing.com",
-              "publishedAt": "2026-12-18T09:53:50.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Did Bessent Lit Slip Trump’s Endgame For Nvidia Stock? - Forbes",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0VlMEI4ZnVZY0xWWkhrZERQQXpueEtrVm1TcS1Uak1VVS1NVXVZZnR3ckdPbzFuWnBGQlAxWWZVdm1Ua3doaTJwTTZzUXF3elMwZ1Y5SUlGMWtKYVI2UFVIQWM3VGZmQXY1SE5SM0NGRDZCMUVIWEM4QVVzUGE0TVpUMXI0SmtoZlF3MmV0OE1QQzNNaXB5NHpYT3hLd2NyN09BU2ZyVmtjZDF4?oc=5",
-              "source": "Forbes",
-              "publishedAt": "2026-12-18T09:02:30.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "The A.I. Rally Is Back: Nvidia, Arm and AMD Jump More Than 11 Percent - www.trendingtopics.eu",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTGRzUGpIOVNvOUllVnlCTV9TNjltVjA5b2pobVFTaGx4ajFNMjZYcHBfZThOR3hzaERzOHpUajNreDNYdXowMkRzQkYwUDgya0F4bW5vdHZNY3ZDa3E4R0FjTXBTOWJ3bzFCWW5R?oc=5",
-              "source": "www.trendingtopics.eu",
-              "publishedAt": "2026-12-18T08:37:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFJ4c2ViZ2RqWlZsZEZJMnNLNVI4eVdfeW93blNYN2d1X2NoWlpua2t0Z2xXeVNiUWR0N1JDT0s0X3E1ZlBjcElGTXNNQ3NMcVVIcGxQNXRnYnNwVll0V0JTQU9ob2VSX0dib2tJZXVVOWdrOVcxbWw2c2NyVGhqcGZPYlF5MEUyT1VtMV9OdXNnS3BjRUtCVHpFaks1NERsa1BkN05qaHF6MHZtMEhzWldGSTlmU2NuUkNpVQ?oc=5",
-              "source": "The Motley Fool",
-              "publishedAt": "2026-12-18T08:00:01.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTJzSjhHeUJnOTRmcG9jMlM4YmNHbnY1U2tDZktGQVRPbWlnbDhCRndzb2VaUU1senloTDRSYUF3cEc5S0FIbHphY2VYV0JuLU9hZHZXTmlJQ1FtZVZESkRCS3RnVlJ6RWkzSE1Mc1RlcWdqaFpkOTB0QnAyV19XcTBRblE1djE0SEpFaFR1dHJwUXhXaC16TWln?oc=5",
-              "source": "Yahoo Finance",
-              "publishedAt": "2026-12-18T05:54:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5",
+              "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN4NndLTl8wSllYRjJpMkJxd01oeHgxSDlEU180dG16eXlubVJ1eUY3TFF5b1dkb25xRU42RGl0dmVzSVN2WlF6UldVd19aY0R2b3VfYVoxX2Qyb3FjR2pGUWdPaVNfRzAxWTBsOGJBZHJSTjl0YU12NnNqRmRFbGZLcHRXMkpoUDYtLWxjNWpReXNnbmlybURNTUc?oc=5",
               "source": "Nasdaq",
-              "publishedAt": "2026-12-18T05:24:00.000Z",
+              "publishedAt": "2026-12-18T15:20:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Nvidia cools off after Lutnick's congressional testimony fuels rally (NVDA) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFZHVlRQZ1lvM2s0YUYyOHBIbVZhV2lTNTRzYTQtWkM3cFdPNHR4ZmNSeHVqZW1HNVAxQmlzT2hYLUNoS0J0VENUcXdKbmVoWW5rcUJoaklHWE1UZlh5M2E5eTdZazZFNEVZWTRpOHpJbVNWbEt0M3VWMDlPOXcxWFJTRkVIQlVlajJSMXR2dnV4aW1SZWg4SmpRaTVzRzVqbmJaOFVpOA?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T15:13:12.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Nvidia Taught Me to Love Selling - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVVxM0Fmd0xDbUxLZ2hBVnhFRkxUbzdzV0hwMzFCbUJiS3FneWNxazhCV2dNaFk3Q01vZWl2YkVKZ2FPVnJwYnNlbmZQUmFBVzFzbEJoVHQxbFo4SEl6aDc0a3IyMzFWRUd2TUF4LTdxRDd2WFk0OElORWgtVzd5emt6ZFFZcFpqcGlvQ0dtQ1hCRUZNenc?oc=5",
+              "source": "Yahoo Finance",
+              "publishedAt": "2026-12-18T14:55:11.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Nvidia Is Not A Safe Haven, Yet (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemlpUmhuc2QtXzFHdnlHSV9KRGRYUm4xb0VsWUY1d0N0Sm5nSTh1d0J3M050QXBmMXdNU0VwRmQ5d2VweWtnX0c2LWpsbS00dWo2UTRKeFRYdmRnUU5NNEpHQVBGbmxOa3hRQWNrTDFQQnE3UW1Lc3NBOGIxV0hvLU9ULUZIWmdWX1NoTFhBYw?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T14:52:51.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "'A Win for Jensen and NVIDIA,' Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in a Week, but Social Capital's Chamath Palihapitiya Warns of a 'Downward Spiral' - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVEVEWUlzMU5PV0k5NWczUzJsZk1Gb0JsVU93MjFDYW16b3BNY0dqRVl0UUNGSlEzWFlKTFp4b3AtaC1lN0pnTjN6TUpvbHpwc0FkLW9RRnNJdjZVZ1ZlYk1VdHl4eFVxYjlxdHRqeVdlZ21ZeHZmY3R3djRlaHM4Wi1FS2Vnc3pqb3RzWVEzUzhVajZ3a3AzOWtUcGNYbzBKX3kwT3BmbHI4WWVZa3VwNVVTUkNjWV82dkk3V2pXUFVLY24xWVoyRmF2X0tFRDRXY0M3cS12c1pQaHlMcHlfZVVESVRrcV9NZ3hEVWRvbmJxRUxTcXRlazJkTmZvM2NVWjZ4TUZsdFkzczA0X0owVWFsbkN5SDZyRjRGOXZkVWlzRGU0ak9KUjdSWFo?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T14:49:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Rep. Gilbert Ray Cisneros Trims NVIDIA Holdings Again, Selling Up To $50,000 - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS3BxM0JhTkNaeExhc1pIYzJHRDFJSWM0SnBVYTJSaW4wNktwZFh1bVdKWV9TcnRqTVlEWHNRdTUzQ3F6a3YtTWh1XzdqVVNiamRBZXJUcnBsQnpuclJGMFo3V2JXajR4UnIyN1gxZjZINWNRMWFfYkc4M3dUd0FLT0paQmpKYkw3VF9YTEUyUndkSWNRUG5jMVhMeTZzNC1DN0dhNjFqN0xsRXdxNTNUODN1R1IzX2wyVWs5Z216SWxaMzNh?oc=5",
+              "source": "Benzinga",
+              "publishedAt": "2026-12-18T14:45:16.000Z",
               "kind": "news"
             }
           ],
@@ -576,11 +579,11 @@
           "cik": "0001652044",
           "weight": 10.84,
           "quote": {
-            "price": 279.92,
-            "prevClose": 266,
-            "changePct": 5.23,
-            "windowChangePct": -0.89,
-            "windowDays": 21,
+            "price": 281.45,
+            "prevClose": 279.92,
+            "changePct": 0.55,
+            "windowChangePct": -0.35,
+            "windowDays": 22,
             "spark": [
               282.44,
               272.66,
@@ -602,13 +605,28 @@
               266.59,
               262.57,
               266,
-              279.92
+              279.92,
+              281.45
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "Google (GOOGL) Stock Price, News & Analysis – Page 164 - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUmdkX2lHLXFackpsNGhSUGRvVWt5T3d1dEV4SjE5SnZGMjJsUEVyUGFMRTgzeV9lbldLc1gzN1NqMWpGb0tjY0xnNUFrSVZZUHVFZmRtTTN0NW8?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T11:42:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "ETFs Bought $1.25B of Alphabet (GOOGL) on Wednesday - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjRndUZXdlN3X2tVQkQ4bVFKdmtzSmRCaTFrR0IzbzcxZGpMNUNUQWRXeXhqa0loc08tZl9sbGtvaG1VeTF0WV9kcWlOM0FEYlQwbWVBaVRGbFhSQ1B4SVduVlhsdHk5QUZHOVMzRGg3M1NXRllDTEdFRHVrQUlZT2piY0FqV1FGc1RxWEgxTQ?oc=5",
+              "source": "GuruFocus",
+              "publishedAt": "2026-12-18T11:21:51.000Z",
+              "kind": "news"
+            },
             {
               "title": "Alphabet (GOOGL) Stock Could Be 48% Undervalued Following $1B Privacy Settlement - Simply Wall St",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJUSUtlQ19zTll5U1FwX1g3TG1DZ000eTIyTzlJRkN1TU5IT2JEVzR6WmlYYk1DR0ZLSS1RSE5DN0RDRDcyTlZYeEVwZEpqeTVZNlVLd2kxRzJuZDNZQ2pSVXJ4dEJ4cXY1U3FhNlpuUzJRSE04QVZGUnJDeWgtRWJHamxMU1RuLWRQX2xHYVlIYi1hYVJ0aTMtdm0tRE02WXpRN2VyckpwY1J5R01WaG9KcG8xRU5rSVgtTnZJVEZkam_SAcgBQVVfeXFMT3dybzNUTWxwMjRwUW0zQi1iUGhsaGhTMnh4TkI1ZXdqcWx2b0RfVm95UXdSc05WX1VzNElJTjIzblY4VVU0RUl0SXQ3VUp3NXh6VVIzTnBpdHZOTGxSeHk0aHg4LWxYdTltUDdCTHJpZVFwUlhXZ3k5UlFCOEFiNUpxeW9pWHRoaVNZZGR4TThoX1pHTmRrWkNDNjYyMDVLRE9jOWdPSFhlaXdhOXVLQ3VXaGREbVFEdHdFUGsyU016cm5sOFFUeXg?oc=5",
@@ -632,9 +650,9 @@
             },
             {
               "title": "Alphabet (GOOGL) Up 5.2% and Still Undervalued - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmtyUTV1Rk1FT0xTRTVLMVFxVlhsZTNiSHlHMi1vVWdoZEdMdEJyajF6U3N3MTJGMlJ6cVh5WURMYTlGNlhFbHhUb2pCMXdxQmMxYWpPWmM1ZUtKWG1FbEFoa3YzYU9oVUtseVBraTRIODdtaC1mdEUxUGJtSWZ0UFo3VEdRV3E5?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YVGctR29jRmstdzhXZk4xVVNISURPTEtxUnA3dGlURDNDRG14Q0wzLXJpRzFpSUw2SmptaXctZ3RuMEJLV2l3OTUwYVN1Sjg?oc=5",
               "source": "GuruFocus",
-              "publishedAt": "2026-12-17T23:15:00.000Z",
+              "publishedAt": "2026-12-17T22:14:02.000Z",
               "kind": "news"
             },
             {
@@ -649,20 +667,6 @@
               "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0FHVHJfTnczR29BSW5ENEhxVnh0czV2aVBLLTBDMmYyZjk1ME8xajMtN0FQaXRzd3V6cmlyUWV4X2NZMzEwcHd1NFV3dzZLam5NWnhTd2VBXzJmVkhvTmJZeG85T3RuUEN3cnVDN2NOX21xdWxPVW0xM2p3SnIyNFZJNTVoZk1mb1ZIT1FDU3ByZFpTQXN6UnF3?oc=5",
               "source": "Seeking Alpha",
               "publishedAt": "2026-12-17T21:05:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEZGN1ltU2J3b2o5VE5zTVRhb1o0c0drbml6bGRvTUxycHJHUEJtUGtxUU5Tc24zT3VhazBZbUZoOVlhSUtaR1hkSmZhTXIyS1VBbkNzY2U4aFo1cjBuTzk2NFhiNFc2T2U2ZEdCOG0zY3BXd2gzdzdCZTczUEJXZ2ZYX0kzZ1ZXbEJBTVc5MDVycUJreVNHcHNfNXhxakduNDJWWUw3ZENkTU1nNUp6VnRFY29DX0hPNUpEcDZHYUgtX2xCUXRBaDY0ZEJ6dTJNWENzQV9VOA?oc=5",
-              "source": "TradingView",
-              "publishedAt": "2026-12-17T19:17:49.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Why Is Google Stock Up Today? Alphabet Jumps 5.21% to $279.87 as the Nasdaq Rallies 3.94% - Around Prague",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSURtT1lpTzdBSXAzZjhLWi1XdDNBVlVqcFhKSHVzNjBFcHdWTHhCRThrX29SUkcxVE43dGxQTnhVS2EtczN6dXREa2d5UzRwSzE2QjQzV1V2MjZPNnZEQUdCYURHNFVUSkwxanFKb0YzM1ZoRVNMdjFOeVJnTWxJbGc0T3VJNm5OdUpLaFl2aXl0a1h3S1ByUE1EWHpwVGc4dDJmLWYwX2ZsdDQ?oc=5",
-              "source": "Around Prague",
-              "publishedAt": "2026-12-17T18:53:15.000Z",
               "kind": "news"
             }
           ],
@@ -757,11 +761,11 @@
           "cik": "0001018724",
           "weight": 5.74,
           "quote": {
-            "price": 259.43,
-            "prevClose": 250.29,
-            "changePct": 3.65,
-            "windowChangePct": -3.1,
-            "windowDays": 21,
+            "price": 265.7,
+            "prevClose": 259.43,
+            "changePct": 2.42,
+            "windowChangePct": -0.76,
+            "windowDays": 22,
             "spark": [
               267.74,
               257.37,
@@ -783,67 +787,68 @@
               253.28,
               250.87,
               250.29,
-              259.43
+              259.43,
+              265.7
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
             {
-              "title": "NYC Council Passes Delivery Protection Act Amazon Fought - Amazon.com (NASDAQ:AMZN) - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkZVVVVBTGxQdTA3NG1XaVpyMlkyeC1GMV9GQ2VZaFpYVElEMVJJbUNoT295VnZ5dGZJNXp5U2lXZlZ3MVRuMTQzSUk1T2FJRWU0V1UwZnlvVEtnYkQ5SE5qemFicnczVkpvd2gwc3dvcFB3VFdmcUdZdnNlcDllenRGNS1FYjRnQ0EyQlBQVWdFQjFQRUlPbmhmT0VVNVdBRFJCMkJ5azBmUVdUY2lmVEVFODRHUm1DVWpuOVZHR25DeTQ?oc=5",
-              "source": "Benzinga",
-              "publishedAt": "2026-12-18T06:34:40.000Z",
+              "title": "Amazon Stock Just Flashed a Rare Signal That Typically Signals a Big Move Higher - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFVXTnJaUHM1Nm15ZTU4cWtkMXlTYUtOUXZON2hPZDdxSjdPZ3RMVHBMN09NbzU4Yk9PaDJYQXdDZU9td0JOT1pTN2ZqV0xHM3RXdk14a054UkFBY0pfTUNPeG0zcUpYdE1maF9LV2dFOW04emVjX3JUb09pUzhIS3dseTYtNUpsdGw3YjRtVTRocU1PdVhxMl96Q3cyX0ktMWx6VV9hUkQ4OTBZVmZRMUliaExXM2MxMF9aWktSVS1IZw?oc=5",
+              "source": "Barchart.com",
+              "publishedAt": "2026-12-18T15:42:22.000Z",
               "kind": "news"
             },
             {
-              "title": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5",
+              "title": "Can Amazon Stock Gain 30% In Three Years? - Trefis",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmUxWFczZVJCWTlGdE8wYTh2OXdJZmFPQnlfRHBCWFlkYnZPVkJ2aDNiM29lZ214cFYyVDhmQXVXU05KcmN0X0ZNdmtxVmxZS1kxUHFPQ3lvTW5nOWUtekhtLXhNaWVPUkZmT29yOHNES3pmR0duWDlPeFJEa3hxVGtudkV3TzVpX2p5Rk5R?oc=5",
+              "source": "Trefis",
+              "publishedAt": "2026-12-18T15:40:53.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Amazon: Mamdani's New York Could Set A Costly Precedent (Rating Downgrade) (NASDAQ:AMZN) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGF5RjU3bm0zNUs0M01HMFgwRVBhUWZzdkg2QkxUTExaM01MSF9vbWRaNGVRVGhIakFIek5uaHQ5RGVPV2RaenZHRzFESTlEVTZVckstcDdkYUhQb0taTWVxSDVId1llbGVzRGJIRFJFcDkzRGVTMmpjaUZrZkVIeWFXMDYyOGw2R2hVcVFBMlBSREpwTFdTOGQyOWMyeUZmdWdfc2NGcWlZUUlj?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T15:10:10.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Amazon Stock (AMZN) Is Little Changed Friday as NYC Council Passes Delivery Protection Act - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjdPWXVrcWVnVGI4TGNubGtYUVR4NVNZM1VSVl9mUzFQZ0hJNk1Dbm1TeDd1aEY5cS14Q2ZNZnJlOWd2aDNyemJpZVRtQjNHMjRGc2pRMHEzeW1lMlFjSDFMNk1GaVdONXlJS3BONS1hdDhPZzhxcGtDY09PRVpuenc2TzFoMWRnbFhEZS1HOU0?oc=5",
+              "source": "TipRanks",
+              "publishedAt": "2026-12-18T14:46:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVd6MmJTV2I2WDNEWXRmekM1V29McW56ZEozakFUWDJ6T1hxTVd0cHdhN0d2bXRnbW55Zi12U2JTRXlpcldWQWl1a25ZOUstMjdHc2JkNVIyeUpoSXV1TXlhajZUc2w2TG9rVGNEcjJRZE4xcnR0cnZrM003TVpJOVdyZlpVd0VOZFpsaUE3aVNVSVFjQWRhSC11RnQyYWhMa0E?oc=5",
               "source": "Yahoo Finance",
-              "publishedAt": "2026-12-18T06:14:00.000Z",
+              "publishedAt": "2026-12-18T14:20:02.000Z",
               "kind": "news"
             },
             {
-              "title": "Amazon.com, Inc. $AMZN Shares Sold by Douglass Winthrop Advisors LLC - InsuranceNewsNet",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmt5WXlXNTRSSExGOXlvN2s5X0QtRC1Fb0dPMnBRdjgxU1BNZkx6cWZCMDJSVV82YUhrWTJCX3hIUGNPREdaUl9KSEFYdC1RcHhlU1FUVE9NUzBrc19RdmJyRnN4cUg1NTRaQi0xTkxld1NBM3ZNQmtLZTB5Y0FjTHNuVU9kNGxPWWQ3b0c2c2pPNnJ3eElzZ3dnTlJzQzVQUkpKYkpR?oc=5",
-              "source": "InsuranceNewsNet",
-              "publishedAt": "2026-12-18T05:08:09.000Z",
+              "title": "Amazon.com (AMZN) Signed A Multibillion Dollar Laser Chip Deal For AI Infrastructure - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdUN3TDN3OXJYVVkyNVlEajVEMTFQQUUyaDNsZjVEVE82VnFta2lCWFlGbGgtcEljYjBrQU9LSW9qR1NGejFJVHBMWGMzOGZ3Q2NBeXd5akJZeWRpMld1MUx3TGtrdGRMTFVGeUV4cVNKLWZoZ05uS3BxbnluamY1Q1Z0YkJrMVpBbXRmZ0lJc3ZUUUlFTlctLW4tSFlTUkVBdlJ3VlhGMTJZbExwUGtwTHhfTzg1OUpwd1laLWpMMFBhMFHSAcgBQVVfeXFMT2o3eDBWeXcyeDBYRE1KYkFqc0NnVTVqTWxDaGxGVlhBblVYanU2elZfODF6WWZDZEtpR3h0WGx2UXJ2UUg3SEZhRUJqYzdUcnZSd2dFTUNwdHRUekNoLU1kcURQRmdtV01LSEZFb3g1S0VLc3lJOFRXSXg1R1ZOSkZkX2hmRFo2NXBoLWJrTzFrMkFrcENoRlhPdmtmLURMMElqM3c4b3N6a3V0bzM4SXF5NDlMLTRCdWZscEJ1WXZ3VHBfN2ZaSmM?oc=5",
+              "source": "Simply Wall St",
+              "publishedAt": "2026-12-18T14:12:13.000Z",
               "kind": "news"
             },
             {
-              "title": "Amazon Stock (AMZN) Rises 3.7% as Tech Stocks Rally (Dec 17) - Gotrade",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOEJrNUt5Vi1pbXRkZjhkeFpOVnNUWGxCcVVoWkpLSllNRTlubFFnV1ZxeGE5UDZvRjFTR3EzZkJldW1aSG00TTZoRFhwNURfYWRjUExER1RaaTMxSXBqWlkyb2x2VENfU3NtanZienA4eUhzM2xBUmFtMHltMUxiXw?oc=5",
-              "source": "Gotrade",
-              "publishedAt": "2026-12-18T03:00:00.000Z",
+              "title": "Jim Cramer calls Amazon stock a buy, citing its AI model and chips - Quartz",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PLVdPUnhhQUlXSkUxVEszUUxSMkdUU1EyOWtUcWpiUThMc2w2eUpFeXVXa1FSMlQ0cVd0UWRRcUFHWTRJTVJBZjRub01SbDBWOGc0TVc4NXdmVWhaMWxnV3l5RWlhODRzeTZaaUd6WEZ1Zw?oc=5",
+              "source": "Quartz",
+              "publishedAt": "2026-12-18T12:44:15.000Z",
               "kind": "news"
             },
             {
-              "title": "Will Amazon Leave New York City After Mamdani's Delivery Bill Passes? - Coinpaper",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYU9kY3JMV1BOWjU0NkZZaEJzLUxoX2xpb1FRanU5WmhpRUZOTjJWV2Q0ek00ekZJa2tWVlZJREpWd19jc3lpRlVZd3NwWk45OGNMZW9MMmZsOWlINEFpUXNPVmhJN0RDN2xhdVhidUZkYWxRMnQzSkZ0X2hRMzBWTW5HZmJ3UVdIcFlVeUsta3BlWkZrSXBxbE1pdEU?oc=5",
-              "source": "Coinpaper",
-              "publishedAt": "2026-12-18T01:43:09.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "MU, NKE, MRNA, WOLF, AMZN: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcVhxb3ZFM1hEYmJMUEVNeGl5N0xCWE82QzJZTGVUd1VzMXVITUJLS21OSFQwUHplMGZsN21weDNVbWdwTDk1U0dlLTE4WklEOWZNaTBMb241dHk1c012NDFJRHM2OVgxamgyZkQ2SGRRRkNHZzdobUhtQ0NFN3l2T0p3TVZDZkFib2RvRVZJUlBoZUJCSGoyLVRzYzZFb29yNEVGM0FBTUNRT19VQ1N1V1R5VVFWaGlqTWtKY2lDRWxKN0l6X2ZENllWRk9iUmJ0OEJBT21aamlyQnVJTGVLZFJ0YjJheU1HdEdGbw?oc=5",
-              "source": "Benzinga",
-              "publishedAt": "2026-12-18T01:06:31.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Jim Cramer Says Amazon Shares Are Poised for a Breakout - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzVISXdENlBnR3pDOUhfWFdLX0dRaTFRVVVZUU5zT2lWRTZEMnAzamJBdl9JMkIwdERrc1hiT3ZzclRfQUpMbXZiOFdVTW9OVXV4U3lzNnVFd19oM1lBUFVZQmFMT05qTlJaZjAwRjk4Zl9seUpIY3lmNnYwMExkSDlneWlrU2VPVks4ZktGNDgxX3FYV1lyS296ZlgxdnF6TThoVklUcmc5WnZlbHh5RktoN1g4SFc1bGc?oc=5",
-              "source": "TradingView",
-              "publishedAt": "2026-12-17T23:33:19.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why - CNBC",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUFlkbC1EV3lCdWxqbzlOU2J6N2o4dElQRVo1TTdBUmJzLWNGMW1UUVdQVFhpOXBaV0ZiVFhyQW44U1RnMG5TUlRRZnVSWmZld2paZktfcnRfRFptRGI4QWlSQVlfODd2ZUQ5RUlYRlRCb3ZhV1p2VXZIMjRjeGEwMklvcVJPOUFpZjVfQnlwTWY1N19kMWFWZjNmbmxJdw?oc=5",
-              "source": "CNBC",
-              "publishedAt": "2026-12-17T23:27:26.000Z",
+              "title": "Wall Street needs you to think Anthropic stock is the next Amazon - TheStreet",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3I5MHB2emJHa29IY0wyMGgzYjlLTzlSSUpnUWxXd3paSFNHb3UyWEUyaFFsWTBLQklQMG8tYkpEb2JWTC1fLXFXSWtEa3h0bHRSY09FNzZxZWJqVFVzNUU2WC1IRXlYalU3Y0g4WHVIS01ScHdCb2dBTEFaSGhNUlhDRkFWRlcwUTFucVNGeHVYRWNMVUNnWUtsejhReFpUVV9nZ3RFcWNNa2Yt?oc=5",
+              "source": "TheStreet",
+              "publishedAt": "2026-12-18T12:37:00.000Z",
               "kind": "news"
             }
           ],
@@ -938,11 +943,11 @@
           "cik": "0001818874",
           "weight": 11.86,
           "quote": {
-            "price": 12.61,
-            "prevClose": 11.98,
-            "changePct": 5.26,
-            "windowChangePct": -10.63,
-            "windowDays": 21,
+            "price": 12.94,
+            "prevClose": 12.61,
+            "changePct": 2.62,
+            "windowChangePct": -8.29,
+            "windowDays": 22,
             "spark": [
               14.11,
               13.53,
@@ -964,13 +969,49 @@
               12.45,
               12.04,
               11.98,
-              12.61
+              12.61,
+              12.94
             ],
-            "asOf": "2026-12-17T21:00:00.000Z",
+            "asOf": "2026-12-18T16:25:43.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "Record Revenue Can't Save SoFi Technologies (NASDAQ: SOFI) As Policy Fears And Rate Hikes Crush Shares - Foreign Policy Journal",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVmNLV2QwYUg1ODRWR3Z2WG4xa1hZb2J3Q1NHdVZueWxaRDRzSWJnekNSaXcwejdiN2hjS2lMUUNxOFdoYk5CRXVpb1E0d2p5Q2w1MFJGX1M4NThuMU42V3VnY1pTeVVfWlhSVnN0QWlsYk9rcmM0RzZKT05nZTFOcEtJSnFxSE93V2h1by1KSkpSeGNPQldleTE1WW1CNXZCWGVrYlNURWRObkhFdkhKbDJJd0dyWHN0ZWJlTUpTS09hb3hEUGZ5Q1g4N3lMVjdlTmRrcXdmdGtycVFHYTB0MQ?oc=5",
+              "source": "Foreign Policy Journal",
+              "publishedAt": "2026-12-18T16:09:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "SoFi Outage Hits Users Friday Morning as Downdetector Reports Spike: What Members Should Know Right Now - International Business Times Australia",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NSWmNLdXpSUW9scWktWVRLc0c4WHlOLTlJd25Gd0RSWjlwOERtQWFBWEdWdHhfaXhYVHZiMVhlclh6aXplZ3g2MVpWTkpZLW83bGxJRXRuRXJ1cmZVVHJJcEVKVzhUQzVrMFNlcTBGU21DV185U0thckE3N24xUFRRM1dQenp3ZXJYWFNZeVQ?oc=5",
+              "source": "International Business Times Australia",
+              "publishedAt": "2026-12-18T16:07:18.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "SoFi Could Be Building a Much More Profitable Business Than Its Stock Price Suggests - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGx1eGJUSC1ybkQwNi1xcENKcG9ma0ZWUUpqZk5mZXdoaXE0OVdnS0FoQ2g1bWNmNmdjNFYxUTdXQzdKaktfRzBQVEk5ZzZERjlkUGlQYlhfS3BSZk5GSUZGNlhFdmIxVnZFOTVhYkVWRW9HSDZwTzlqUnV4UF9KVmFmQnlRMEJSVmZFWFNzYTVsOGFMVm9BYUxmWXkzT3FUTV9ha1VfV1dGaFNkakppSmxYbjh1Z016VzhCZUc4b3Z4MEZ2bHYw?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T13:47:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "SoFi Technologies price target lowered to $15 from $17 at Truist - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUs1bUpOVWg5WUo3T2ZGSWxHZzUxZmtrWExBRnJHMXZFSlE3MVVId0VFQkZCYnRUMGxOT3FGaTZneklCdnRhVm03OF9LcHpMcllDZGF0dC12cnB0XzkyRUxiWlA4UGFsRnk4REdvQVZpVUdzblB5el9oaGNiNzZUOHRZaDc4VTVuQlpRWXlmaGtLRmpid0pJck9pdWE4Q3U5aGhlSWNZd1hKTE90ek5odnRR?oc=5",
+              "source": "TipRanks",
+              "publishedAt": "2026-12-18T13:42:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Prediction: This Will Be SoFi’s Stock Price at the End of 2027 - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVBYSHc5ZjVhcjFFd29Rd2dUSTdYUFJpTnh0eEVkeXRmd1Z5ZV9NOEI3NE0yclpJMHA4NWFIbDBXdVR5dmlxQnd2OXJHOUJpdThzcFRhNzZkOVhMZ0JoUUtZc1JFSWRVbXJTRElfamw3SXNYSjIxWno5UGtPa1oxRkptbGJ3VWJ3cGYzOHZJX0haeU9PX1R2VDJubUsxWkVxbVVyd001OA?oc=5",
+              "source": "The Motley Fool",
+              "publishedAt": "2026-12-18T10:43:01.000Z",
+              "kind": "news"
+            },
             {
               "title": "Too Late to Buy SoFi Technologies (SOFI) After 5.3% Rally? - GuruFocus",
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWVXb1hGYTlBRDVIa0RadUlvWmd0RXlBS0c5QmxYdlkyT1M2R281RzZoYUNYVjZXd1djNHBKaG9FZEMwWENBQ3FjVnR2aGtEQllSWVVlRXMxVTZoejN1MWRBUk40N3N2ZmVTeW1aOHZmU3RfSzU5UjlnajJ6V291RVlnUE9NbmhCb0QzNF8zZmxyVThyZ1JV?oc=5",
@@ -990,41 +1031,6 @@
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSjZkNzFmdldxYzVXQTVDNTEtTk1CZENWZjNsa1pjTHRuMVgzSWhOR1dmakFlUzJuTXRWa1A3YjhjT1NLdng5TExyZ2xNaFFkTTZvNVBFWk4zNDlXUVc2d2k1YmprbExhbllaLW1VWUJJQ1BTRFE3Mmd5NjVYYW1SVGlxcG1oX1lDSGQ3bWlETXRPYlh1aWtKZmdWOWd6aV9Qcm9KWEFfNWUySnpHbkIycnpxTVl5M1ZLVmU2SWRB?oc=5",
               "source": "scanx.trade",
               "publishedAt": "2026-12-17T20:05:32.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "SoFi (SOFI) Stock Looks Like A Bargain On Its 56% Slide - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2FNZm5MUElzR3NZdzdPRFgxV1pIUFZZTUJ2X0VuT2VEc2dfR19Rcmh0cmRxUXQzUV83LUlfTDVobGFBSnA0cTZFM05OUHplU1lEUlltZFJzN1RqM19RMm9Ca2dLY2sxVGpsVW1MMGpYaWY1TWE0UlVtQ1A3bjBUOHZ0R2h2a1ZzQnZvMUktMHlVZUpOVmVKU2JsWUNmMW5VckZJSFhhWnc5Z1Y0WVVIUzUzaDZteXNCdTZxcHRHYy1YbmMtZ2tpeVdobzdYTEQxdWxJdkE1SG9hd9IB3wFBVV95cUxNbi1lSmdUZTFiRFdOd19wR3lmRnVZRHpVcVo1OWVOb2J0RGJadDVMeW1Oa1kyNnhLM3YxMjVWWG1IVWJPQ3VnSnZ0TDNOa01ZQVlSUmprQ3B6cDEzdEJPczc0UUEwSXQxVk11VUx6V3RQMTZ0MEpFS1lsUndaZlUxVkdWVkxkTzRZMWFheU1sLTNuN3lBWTV2T1kwUnVORnFBNW5rSklfSDExMUN2eVNzNEdWMWtxQzdfeU5EQW5LTTJEdTlEN1RWN0VrbjNYODZaVXBsWnZCWTAwY2JaZlMw?oc=5",
-              "source": "Simply Wall St",
-              "publishedAt": "2026-12-17T17:15:21.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "SoFi Technologies Rises 6% as Broad Market Rallies - Timothy Sykes",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUZ6dUhySHFIejRMNTRqTmhBWk1DOHBNcnEzazI1TEhhZWh4bXpFWXg1RnJZaGpLLTQ3YXdaWG9Iak1TVWFYallvWU9RYlF5cF81UlBaUHd4TzVDYVBDTU5YVkRDSlZ0MlpEZEJZTGo1SmtMNk0xeU9Ra1Q1M3BibmNSWQ?oc=5",
-              "source": "Timothy Sykes",
-              "publishedAt": "2026-12-17T15:45:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Here's Why SoFi Technologies (SOFI) Could be Great Choice for a Bottom Fisher - Nasdaq",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ20xWUtxUDZSTUVwQy1oMmtoRE5YMjhmNVVJcThwTVlaSGdEamZ6Zm9xM3BwWDJPRnFWQndmbmJsUjNqS2E5dDA3UWs4OTRYMXdXbnJyZDZINVNwOUtMeHRqSVhycDdJOVZMVGd1REw5YVFCX0pWdXNZaTZ6VmhwTVRUTmt6dDRaeGdCdEwyc0pIZklRM2ZVcHpTQVJ4dEJZSGc?oc=5",
-              "source": "Nasdaq",
-              "publishedAt": "2026-12-17T13:55:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "SoFi’s Growth Momentum Hasn’t Broken. A 60% Drop in the Stock Is a Buying Opportunity. - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN191WlVuMkU4MUxfSFoxRU1XWGlLMDFIMVZtaDlIR0xOX2VQVE05ckhoYVVHMFFQVk12a2RpdC05ZlRJMjlTOHRNOV9sZ2VqNzJyQ1pKSWttUEI3Qy1HZ1RWRHowanY4NFNkZHF3NmF2RXZuVGhCak50N0M5U1VBRXVtRkdtMVktQVFSak9fQXhVUnlnT1Jn?oc=5",
-              "source": "Yahoo Finance",
-              "publishedAt": "2026-12-17T12:57:13.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Form 4 SoFi Technologies Inc.: Anthony Noto (Director, CEO) For: 8 December - Investing.com UK",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPem1YbEVqTDdNYUw2T1NfOHBCZW5NMkRrd2JZMXo4ODA0SDhCbGhReU5Pdi1iUzRzbHc0aTBkbFp0WnN1emZNWE9vZWtlZ1Eyb1FSQzloWGtGbi1qUnNwN09KMGt3aWlvT29Oa1JzZFBURFdrLVF4cUhuMS1leUFUNFVQamIyNEFpSDRvbnY1UjBOZmp5TEtueU5Ja2JUNGpTRlhtSzR2TkRkaGpXVEdrcTFhQ0JWZkt1RkJtaXdYTnBiOHNXRHhYTEFB?oc=5",
-              "source": "Investing.com UK",
-              "publishedAt": "2026-12-17T03:46:00.000Z",
               "kind": "news"
             }
           ],
@@ -1120,10 +1126,10 @@
           "weight": 5.75,
           "quote": {
             "price": 72.43,
-            "prevClose": 64.6,
-            "changePct": 12.12,
+            "prevClose": 72.43,
+            "changePct": 0,
             "windowChangePct": 4.71,
-            "windowDays": 21,
+            "windowDays": 22,
             "spark": [
               69.17,
               68.65,
@@ -1145,31 +1151,53 @@
               66.95,
               63.93,
               64.6,
+              72.43,
               72.43
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:42.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
             {
-              "title": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now - Barron's",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWtDYm1BXzRVV0xOeDFDZmpNQUl1ZXZlNllNVWg0bWxiYS1CYmg0QnZfMVc5N1ZQeDJ0OGxFcHpyeVhCRnpQWmFrNENWMEdtQWZzNFYtUHdaSDhreWVSWnIyeDBSc3ZXaHpOcHl2YXNXTzNRVjZPVmlvT3dvbVNrb0xoX3pSbjY1ZG5OMEJjVkd1MV9FZUpQSzBn?oc=5",
-              "source": "Barron's",
-              "publishedAt": "2026-12-18T10:00:00.000Z",
+              "title": "Robinhood Stock Has Its Best Day Since September - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEpEUlpPV3hLdVR5NzdtcXZJWGZTRHNSckdHMHphbjR4OTViQlc4UzEyeTJwcUZEQ3RYVnl6YmtJNGR0bWNZWVN4cVRBTGRhS0hILWdfb0d0ZkhONlVodmE0d0tsb2Fpa0lYTG1kMmFiX1ZYVmdjc3lxSkhKbXdyRnM4X3FTcDM5WUNsR0l0V3JyakdsdkdZ?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T13:52:00.000Z",
               "kind": "news"
             },
             {
-              "title": "MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWhCN2dXRGVpM29qRWxEU3dabmUwT3c5S2QyVmMtaFhtWG1TNXFpQWRmc0pLY3Zqc25zN21ZRlg5NUNERGowOVUwSGVhV0JabVVjekxjQ0daUFppWVRMZ2dYNWQteUwybkd4M05faVB6Mk1tVzN5a25kZXpjenlhRThMY2taWFJfWk0xWUp5elp0TVMyek1R?oc=5",
-              "source": "Yahoo Finance",
-              "publishedAt": "2026-12-18T02:38:00.000Z",
+              "title": "Robinhood stock analysis: good fundamentals, but technicals point to a drop to $50 - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVZVYXRVelpVR1BJbk1lRmh2SklMZ3VSNWNQSkt1V0gwcXRzWFBTQXdEZWRweUktWVVtNHZ3RTFvd2g4bXVjc2lVVmJNT2ktcmdhaThBcERjOHJoWVdMSUJWNFpyWWFPQTd0U1lQQlIzSjQxdndUeDlVcjdlYWlUTGJTY0hqR2ozZVdfeWdCUFBkQVZMQkxDLXlhTExGdWhsRDRkZWM2eGNDdHVtOHJpSEtkVjVBaV9RUzlnTGpMakVXRXo5bGc?oc=5",
+              "source": "Invezz",
+              "publishedAt": "2026-12-18T13:05:01.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "CFTC Sued by 24 States Over Prediction Markets: Is Robinhood at Risk? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2VSeFk2Z3U5bVJrUWo1UTBUeHVPQzdLZjdlWTJvekdBR05kbkc2bjRLU2phc1FHY0JJa1B0WXRZTGg0a3d1akJhUzRiSFZNVmFYemM1UEtBQm5YSjhrZ0IwdzViaG12XzlkNnV2MlMwTGlNdWVkTnMyMlZFaVVCYi0xYU5DUjBEaU9aald0RThPeDdoNW9jbHJuc1RxcXR2djJ3dG9GdzBMS3VOM3dXbnlvbzVDdmUyUmtWRFJpYlM?oc=5",
+              "source": "TradingView",
+              "publishedAt": "2026-12-18T12:28:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Reddit, Robinhood Stock, and More Tax-Loss Selling Victims to Buy Now - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWtDYm1BXzRVV0xOeDFDZmpNQUl1ZXZlNllNVWg0bWxiYS1CYmg0QnZfMVc5N1ZQeDJ0OGxFcHpyeVhCRnpQWmFrNENWMEdtQWZzNFYtUHdaSDhreWVSWnIyeDBSc3ZXaHpOcHl2YXNXTzNRVjZPVmlvT3dvbVNrb0xoX3pSbjY1ZG5OMEJjVkd1MV9FZUpQSzBn?oc=5",
+              "source": "Barron's",
+              "publishedAt": "2026-12-18T03:06:11.000Z",
               "kind": "news"
             },
             {
               "title": "Bitcoin Recovery To $45,000 Lifts MSTR, HOOD, ASST Stocks: Is This Rally Built To Last? - Stocktwits",
               "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOElkQ2stV2luX1czUmxOWEYtS3RmXzBsMWNQYXRBVFd3eUd0ZHRMME1EeGpnTWh4dnFxd2pIdGgwbjc2WUdibjVtZnRBbTRxZl95MDJqN0J2NnpZdWZqN2dyRUtXSHRjYWZpanQ0akRqZ01OSVJIMGpWd0g2d19scHpUV1BlSm41TUl1amFGUnVBUzc3eUFXSExpR2oxU3lWb3lXcXEzOWhveDZiOWlNUlFPS2dGc2p3RnFRY2R3WjhycThNQW45LU9sYXVBT3MtZ1BnZmtR?oc=5",
               "source": "Stocktwits",
+              "publishedAt": "2026-12-18T02:41:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWhCN2dXRGVpM29qRWxEU3dabmUwT3c5S2QyVmMtaFhtWG1TNXFpQWRmc0pLY3Zqc25zN21ZRlg5NUNERGowOVUwSGVhV0JabVVjekxjQ0daUFppWVRMZ2dYNWQteUwybkd4M05faVB6Mk1tVzN5a25kZXpjenlhRThMY2taWFJfWk0xWUp5elp0TVMyek1R?oc=5",
+              "source": "Yahoo Finance",
               "publishedAt": "2026-12-18T02:38:00.000Z",
               "kind": "news"
             },
@@ -1185,27 +1213,6 @@
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXFMc1ZQaUtDRWJ5OENKZVV6TGpiMEpDWDRjaHZCOWN3V0dBUjZ1UVY2bGNJMUFSblBpcUFrT2pWUTVqdVN1SUtBck82R2NuY291aV9WNWJxUzdKSFZtNGZpNzVSQXFSSEdPSE9IMmEzd01Dc1NUQk9OWjFfdlpSakxJN3ltYlItTVRsRXZMdktoQkgt?oc=5",
               "source": "GuruFocus",
               "publishedAt": "2026-12-17T23:27:45.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Is Robinhood a bank now? What its new charter bid would — and wouldn't do — for your money. - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0cyX3RYS3VYd3BoRnZYQnNQMkpxUU9PN2FTT1hqNTNJTWZjeGRIRTEyYWE0eUVzaHhvMmxqckdhanhGV0lKLUYwanZXTW42WWpJNGVlVXcxTDFBR2tmMG9BLU80UTlMcGlnQmo1Y3p3d2xZVUFZWG1YSnZQTVhxdndPRWFKYWdhYXBzc1VmdWJwaDBOaG9WMW9EXzgyYzNia3hUV2w3QkN4OGFTeWNEazVFeGZmakszeUdvdEhoc2h4eDBSaXFoaGVUSTA1WUI2WGNKTGM0WWhzY0k?oc=5",
-              "source": "Yahoo Finance",
-              "publishedAt": "2026-12-17T19:02:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Why Has Robinhood Markets (NASDAQ:HOOD) Stock Climbed 8.96% on Thursday Without a Clear Catalyst? - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSzI0bl9UTUk3WWtiMHhQNzVudlg3clMzbWh2YzQ0SldHclF0V3BySDJpODE5Wk5zUzFxejYyT3JSSWszTHZtYTlnNVpUSThMX0wycmlER1ZCblBlYTFNcjZfZE15ZXdBajZ3ZlBvcDlPN0o3QlNILVo5MEJOMWxCMFVvb3ZMQ2xPQzRqSXlNSndGT3FUdmFjUHIzNkdWSUVlSU1WWEY5blh1TkxmdEJDRjdHTjdvd3hYSHdCZ0dXNlNHeG8?oc=5",
-              "source": "kalkine.ca",
-              "publishedAt": "2026-12-17T18:50:07.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Top 3 Financial Names Higher Alongside Crypto: Are Robinhood Markets (NASDAQ:HOOD), Pershing Square (NYSE:PS) and Securitize (NYSE:SECZ) Connected? - Kalkine",
-              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNekw0V1VOMDFubFNxYVZLMGM1elB2ak5Xa0VMX1lVMENrWHVkRXFYMnBZVjExektLMDBBNXhBbUtCVGduX1hER1lVWWRWLUJNTG9hMGZiZjRTazFUdEtsMGhodWJuSFVOSURxb0JxS1BERmlUMmM3cExCUTJER01iY3F3WVZsY3BrWFUxdEhueGpONEFObXdOSS0zb24wRzhRQTRyNEVFLXlqdjFSbE8yNXVxOUM5YkhvSzZjSWh1a3FoWVloaTJ3aDRuSFdfYVB4R0s3R2dWS1pjUVlPVUVOWWZweEw0S1hlZHUtVG1zbVl5VDlvZmhBNmt0S0xYLWRTam1F?oc=5",
-              "source": "Kalkine",
-              "publishedAt": "2026-12-17T17:45:00.000Z",
               "kind": "news"
             }
           ],
@@ -1300,11 +1307,11 @@
           "cik": "0001907982",
           "weight": 7.12,
           "quote": {
-            "price": 9.32,
-            "prevClose": 8.69,
-            "changePct": 7.25,
-            "windowChangePct": 21.2,
-            "windowDays": 21,
+            "price": 9.9,
+            "prevClose": 9.32,
+            "changePct": 6.22,
+            "windowChangePct": 28.74,
+            "windowDays": 22,
             "spark": [
               7.69,
               7.31,
@@ -1326,13 +1333,71 @@
               8.62,
               8.77,
               8.69,
-              9.32
+              9.32,
+              9.8996
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
-          "news": [],
+          "news": [
+            {
+              "title": "QBTS Stock Jumps 9% as Quantum Rally Lifts D-Wave - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGRVR08zaE9iY3lzUVRRdWpTQnNRQVZ4R1Vremk4Q1Nvb3k1eE1NV0tsMzNQZ1FXTWdIRVVmQ1pyR2VJcmIzTFViTXp2WTZzT1l1V2xHTEk0Z1pabFM1R2M2Rk1IR1NiZHpEMnNGLVJ5b1VRLUJSY2VEUjZYUlBBbHZRM2ZzSTRhLWtKd2FqTQ?oc=5",
+              "source": "GuruFocus",
+              "publishedAt": "2026-12-18T16:08:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "D-Wave Quantum climbs 9% alongside quantum-computing peers (QBTS) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1ZfdzN1TVIyUmstR19rNjFUSGZIamhlS0t6am9qQ29KV0c0WF9CbnpBYjJ3YjVUVkZRQkxxRHgyNy1OZzc1VTJha3g2cUlkTmQ2cG1sTU5SWWZzaWNQVGlEdm5PUWllRTZEQlhRZlNHRXZadlBaQjNpcFh5YkdoQ3BIblBuYmV2WnN1T1pDbUF1dDBKUXNxUXVFMlg5emIzSWRFRHhn?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T15:38:41.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX2JoaEhuMjlRbG5xcERhN2JaV0V5Q0tQS25ycEU0UVd3U3c5d3FoajVjdExQenhnNmdMY1E5VXIzWjA5NzNtSlljQ1R3dGJjMkJncTByeXNkYzlzMWxJS2NDUndKMG51N2tjV21RVXNNWDg5LVVIa1JLcEJ2Vm1NVHlzSm9TWnBVZmh5TUNlUWlfQk1wTEVBbWkybXljNnJNaWFIX29OV2haTms1OWdURk1QWWwwTUI2Zkg1SFNZODJ3dXltcFZOWHJQcXFnLUx4Nk9QZkFYanBhQQ?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T15:27:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Form 4 D Wave Quantum Inc: Stanley T. Black (Exec. Vice President & CISO) For: 15 December - Investing.com UK",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVR2V1MxUFFYa2Y5dHhRcjFaQVFXRk9VdnVPN3FtOTFndUI4eWdLeHR5SGZuQjd1aV9ZMkNvVGdjcU9hQWR3Y1RUSVc3THBpNE4xWDZ6QUVTendIaVJpSTEtYkhnQXhGc25IeURNb0hlRzlzaENZZFBkUDFUM0FuSVdWTHZsS0RZYkdjU011eUxEMHdFaXZFd1lEakZkYkxQRnJkdzBBbzI2ZWtCVVI3Sm90VUN3MmlXRmFzMkxJRTd2Z0pyeUQzc0xNWHNCb2Rka3JGWUdaUW9rd2t5?oc=5",
+              "source": "Investing.com UK",
+              "publishedAt": "2026-12-18T08:02:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Form 4 D Wave Quantum Inc: Gregory Golkov (Acting CFO & SVP, Finance) For: 15 December - Investing.com UK",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZTVXA4YlJYTGZYa2Q4eWhaRVpTM245SlBPWndCTFN3Qklkc05lYVhvZEhsMGFtWWVXN1JuMVRqRmRUREM1UzBXVkJLZm1RZk1NYjFQMTlGNWdVaW1pVWNBamtPXzJobnhsTGdHZEFIRG9ERVdMTWpVZXJrR0JUb2ZEeDYwX3c5clN4MVpMXzQ2R2UxeWV6MnVYT3hzakh2ZGdnWXBjTkJSTlRONEZFclRTaF8tWWFiWUVJMGhZNlBLS3ljZ2FoOEpMZDdZbDF4U3RLMEdHekI4Zw?oc=5",
+              "source": "Investing.com UK",
+              "publishedAt": "2026-12-18T08:02:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "D-Wave Quantum CISO Black Reports 1,535 Shares Used as Payment - StockTitan",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS1dxb1J2V0ROc0x4Q05pV3J4M0M1WGhscGNVbHlSSHozY0M5cHlXMi1kV2VNMXlodC0ydS1VWXkyOGRVZXpNekJHZ09UQ1B5V0xlR2VHdkVyOXVCbmJNNTMxSThINmNRMGs4X2F3bmhtdFFTRW5lQVRGNTJZLWVOLXJSVmhoTG4zTUZIRndQdFNfcGwycHhsN2pIZkloQXJzZ19WYXl2RGdLNWpHUjFSMTRB?oc=5",
+              "source": "StockTitan",
+              "publishedAt": "2026-12-17T22:55:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "D-Wave Quantum: Ames Has 1,543 Shares Withheld for Taxes - StockTitan",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkFLY2RQWGVPOUhWcFAzVzNvb09mdjA0TWpzYnR3blptVDZfaGQxQ3cwZ0tyTXpIRjVlV0VVZlRFanBKNnBocVNFeEh5WEllNmMyTWstWkJ2Y1J1LXdQcHA3WGUxWGVJWjV3ZVNCSFh6VENFWGw2VlQ2WkxGQ0c1YVp4RUxPNHBfVHZBbGtYOEJDY1VUaVI3bjh4R2FsRkpxTWxISUM2RVFHaVR3ZE0wakVR?oc=5",
+              "source": "StockTitan",
+              "publishedAt": "2026-12-17T22:54:18.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "D-Wave Quantum: Golkov Has 4,509 Shares Withheld for Taxes - StockTitan",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUpfUC1oNmZOVUdGWGZEVHFkWmg3Z21aSUF6X3NxT2JraTRpWTVqekdvcHZhUHRrT1k5X0ljWjJaSUFfQ0tJVEprQ1dHSWFQSUROdFpBaHQ1dzdqaGVsTmdvZjNFM2VLTnQ4clp0ZHBMN2VITlVwd1JucDdiaXZFbldPRkVDRDJpdTlJY3duQ2ZvWWxLcUM0TGQxWkt1dUQ0bF90Z09ISDhCTW0xQWcwUlVn?oc=5",
+              "source": "StockTitan",
+              "publishedAt": "2026-12-17T22:53:46.000Z",
+              "kind": "news"
+            }
+          ],
           "filings": [
             {
               "title": "4 — D-Wave Quantum Inc. (FORM 4)",
@@ -1424,10 +1489,10 @@
           "cik": null,
           "weight": 1.75,
           "quote": {
-            "price": 1426.4,
+            "price": 1489.18,
             "prevClose": 1435.24,
-            "changePct": -0.62,
-            "windowChangePct": -19.63,
+            "changePct": 3.76,
+            "windowChangePct": -16.09,
             "windowDays": 31,
             "spark": [
               1774.75,
@@ -1460,67 +1525,67 @@
               1379.59,
               1358.84,
               1435.24,
-              1426.4
+              1489.18
             ],
-            "asOf": "2026-12-18T10:17:58.000Z",
+            "asOf": "2026-12-18T16:25:39.000Z",
             "currency": "USD",
             "exchange": "CCC"
           },
           "news": [
             {
-              "title": "ETH price at 6 AM EST on Dec 18, 2026 - Robinhood",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0JfYlViNGw1UkZKT29nZVluWDdxdGdGM0RjTnJnMllPaDBMMVlmNzZ2MVlCOEpVVHJPWjVMMFVQZ1BqWjBLelAtX2FTU1g1MkhFOHVncGZscTNSWWlzN1U2NXFVSklXZl9JdkRiY0huaEZ3SE11SVo0UzhMWUg0enJ0cGdxdGo2X0JXNTFMT3hjZ3NyVnU0OXhVeHgtdFdDOHlPblFOR00wTkN2STVn?oc=5",
+              "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+              "source": "Benzinga",
+              "publishedAt": "2026-12-18T16:08:44.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "ETH price range on Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT09BaVJyU0FuempnY3FmOTRHQS1qdmJLOWVHcFZNcy1qN1ppeEl2T1JDQ2hCeF9mM1BiMzg3OTJvYlZqQjZwYWd1bEZDS00wbHpDX2N6bGd1RlpTME1wZ0x2SG9NSFYxdXV2NjVWV2tlcUR2MjVyTXZOSWduSzIwQm1YQU9lcDhzNUhPakRoN2RIRTFvNnlRYjZGWEJtcjA0czAyNjBmSjc1b3JMUThVR281cjE1dWM?oc=5",
               "source": "Robinhood",
-              "publishedAt": "2026-12-18T10:03:20.000Z",
+              "publishedAt": "2026-12-18T16:05:41.000Z",
               "kind": "news"
             },
             {
-              "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFl2cE5SMks4T3ZkUXBBYlFQVE8xVmNPWTVsVlFGaXhkbUR1M0p5RnFBY3R2emFTczA2RXhsU3dxbnBCbERJTHVNRjdac0d4UG9POVNzQzVaNG5UVWJXeXJCY3JSUThMUzB4X0pobnBmUDA3ZkJRQ0ZjM083M015N2duTlBNUmNXczRmZ0hmcnlaYjBuQVJRaUxhUmp0ZUQ5Mjg2MGNkM2pOcktxOVk4?oc=5",
-              "source": "Invezz",
-              "publishedAt": "2026-12-18T09:56:15.000Z",
+              "title": "What's next as Ethereum holds above $1,400? - FXStreet",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTJKMzRUM0ZrQnZVWXJUaE1nYnpXaGFfWG13YXhuaGNieGdWT2o2MDRCTnNmU01JUzZjYUxzZkIwR3hWZElXOHBtbmREX3BhTHY4VUdaY0JTbGFkVlREUXVvcTFRaFFyMjktcVRiR0t5MkJrUUJRcE1QUS1YUlF0RV8zREJ3bGpZYV8yek1RZTV3QnZtckZzZHVpQXRJZ2F1N2VLeU91cGlFa2ZjT2h1LUh2amFHMlNjTmJiVkpNc002Y09ubkE?oc=5",
+              "source": "FXStreet",
+              "publishedAt": "2026-12-18T15:42:10.000Z",
               "kind": "news"
             },
             {
-              "title": "Ethereum wants bigger blocks. Why could a first payment cost more? - Crypto News",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0RLZmsycG5kZ1B4c1NFNllST2F6TU1uWjNOWW9PNTN6cmJ3T3VkWjRqNjJmb045cTlqNHhDbmZST3JOS0dzblNFelVnaHZMN0d1WHRhRFNyaXB1MTFCSEJUWHdwZV9NbDRXMTRFb0tLTVB3VXdOemc4VHVJRVpQZFg2MHdQX05pYlJnREd3?oc=5",
+              "title": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSXdDV0E0OHZPREdxRDJNYmZKQ2VNNENlQUY2VEFTY0FPQlZhUHdmYk1jUE5helpTT0dxQ01GTlFfV2hDSlVqaUJDQmE2bnBHdzFuMElvWGZ5dWVOcDhFSWxxeXViXzZZeTVqejZ4M0NmYldq?oc=5",
               "source": "Crypto News",
-              "publishedAt": "2026-12-18T09:40:46.000Z",
+              "publishedAt": "2026-12-18T15:29:35.000Z",
               "kind": "news"
             },
             {
-              "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion - The Block",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWRsS2xuc2VLWEdVV213QlJPdUQ0TUtzbVA5Q1l4ck9UdGUwcE9WYUc4VC1HV21MancyNzQwWUJaUTZDZGR1U09wQ0NLZnF3akZ4d24xMEs0bUdIeEJLX05Ra2Y4Zy1NTTBMWFM2dDRwaDkyT1lMaThCVGFqVk9qNTUwc1ZSazh1RV9EcTVlSmQ0WFlSWEllQlgtZUdzLTl4SDB2YlNwdi1XWVJs?oc=5",
+              "title": "HYPE Sees $132M in Net Long Exposure While XRP, BTC and ETH Face Bearish Bets: What’s Next? - Coinpedia",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkpJOFJwOGJQUWdVaU8xdkpPQ3lTUzV0a2w5SldZZ0JWUnhuVEEzblFZMWliNF9oZFdmRXRocWw4U0thbnh5WXZpLXZpbjZLY19WMTlTcTlDbVRQR3hxOFpBR2ZQbEY0MHhxLXYtOFBpbDhyeXlqMEQzS3lKa21uUUYwb1Q5eXNIa3VTNTBMeHl4dlQzZGhvRm9ySHlXV2pqbTRrYWlGU3Z1OVkxU0hlN1ozbXFHRjhhU0RRYlNoam4tZ9IBxwFBVV95cUxQXzQ5UDRadE8zZWdDcEtWckVPUzlfallHT0Y3SW1lTVNRUUd1SUFfVTZhYkhkcWV0S1RVdmpTUjB2STl0U1l2OUZwN3dVM19VcjZPd2RqT3Baa1RXd2JCdTBnN3AyNTI3dWNfWTh5bWpFUlV5RElITVA2NDFOUjN5MGxZSUhFd2lZZzZIU2pGOXRNaXlyLVJvbWROeVh4UTVtV2RkSkw0d0N6RDBSQ2JOYkxNcEI5V0oxdXZYNEZobG9pRFBfU2xZ?oc=5",
+              "source": "Coinpedia",
+              "publishedAt": "2026-12-18T14:28:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff - The Block",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdHI2cXFIbE5SeTJOcDRxLUVybmpsTFRaa25WcDVkMXBTSmdCM0ptMUU4czdXQnJ6ZGo1N3RfbmRCTU02V0V3R0dEX2JlNjMtMjZUdHBxZXhGcHFsNUplNnNLUzZUUC00OHpoYkF4V09uMTZra1FmZHlKNTRLTE92UE5vN01PamhVeUh0SDRuMlZhNUxGMGxmNEdEbURlVHpPMXNJN19QcllmTWRpbG83M1FQRGhhTzBqR3hidHRSTy1hbU1HTkkzSmUxa1Exdw?oc=5",
               "source": "The Block",
-              "publishedAt": "2026-12-18T09:19:00.000Z",
+              "publishedAt": "2026-12-18T14:00:00.000Z",
               "kind": "news"
             },
             {
-              "title": "ETH price range on Dec 18, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkJaOWZJWGtWSUpnVzNTX0pDLUplLU5aYVBkTTRSTG0zTnNSQ1lYVUhIYkI0X3RzQU5yV2JzelhURDlhMWhYUkVPazFBT3pEX2VKT0tXVWg5TUZfUnBiZUlxVE4tb3NpLXZ1aTNoUENrNmNkZzhEMll0bU44S1loWVRRQXBhMWlHQUxTWjdlUVh3N05ZZU9vOVNxWGJhbmRzbk9mbnZrbWVScXRPR2VPSWhKNkZjQQ?oc=5",
-              "source": "Robinhood",
-              "publishedAt": "2026-12-18T09:05:09.000Z",
+              "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes - The Block",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYm9QeXV1bjEtV1AwYjVSOVhmWTVpNWFqSzl5LW5RMjhDb05ybnNpWFUxSDBhRUVxdmR4dVdQY2dIMHlfRzdkekZwWXc3dDQxbFc4UVRGOF9KYllIOEFvQ3ZoNnJ3dlVsRUg5ZTVpRERtbnAtc1NoLXQ0MUJnczh0SGhDcHlBRkxpVGlxb2VPS1VBN052WWExSVpHcVcxeWc0dDA1Q1dZVFBERDREbFkyaVNkU3hSUnlEUU9RY2I4QjBobkticTdjR2FmWWo3MDBwZmFIT3JBQWp4dzFzbmdnbjBFWlc4SXFneG5MVU1OdHBpWkU0MGc?oc=5",
+              "source": "The Block",
+              "publishedAt": "2026-12-18T14:00:00.000Z",
               "kind": "news"
             },
             {
-              "title": "Crypto Price Analysis Dec-18: ETH, XRP, ADA, BNB, and HYPE - CryptoPotato",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDd6MFJReGhGV09fRHEtSk9DMENOeHBpVXM0TU80Y1lEYVhrYVZlUUZuQWhPNHNWNUY1cnBiVkUzNlRZMHpHQlJYWUpyRS1tRlpYeHgwX0RQMklUT0RaSDZVYzJwMVNyTG53WlBsU3hhbnJ6eUxWeHRCV3Jmb2FRUWhTTzVfQQ?oc=5",
-              "source": "CryptoPotato",
-              "publishedAt": "2026-12-18T09:00:00.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
-              "source": "CoinDesk",
-              "publishedAt": "2026-12-18T07:53:11.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "S&P gives Ethereum its strongest blockchain risk score - PrimeXBT",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGxzMmpWT2VENzJCYlhJaVQ0VlFWY1N0UERnd0hFV0lWR3FlSnJRWENKVS1ZeWlxbS1pcVU5QVNRRHdrSW80RjZmQno2YkR4clJtUjFiZlRFUGdNVVU1RG96X0IyWFhBbDhiXzZRWS10X1ljNi1yNDlhM0FCWEtrS3czNHg2ckE?oc=5",
-              "source": "PrimeXBT",
-              "publishedAt": "2026-12-18T07:01:58.000Z",
+              "title": "Ethereum Price Prediction 2027: Citi Sees ETH Recovering to $2,453 - Coinpaper",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREhLWFZwWEJLVU43Z2RBNGNnRVU0S1hwaE5uaWNEMXJlMXJ4VTJQWVNUVkF3TmxVU1doaTF4dnl0S2ZIMUUtRHpsQkVOLXZ1eHEtLWJBaExDWGphcGY5V0I3VENtSm9IbVVBQTNxbVJaMGhPM1NnLXA3QkxBdnlGTnlPS1VwVE40VDhjYW5wN3l2WGNTNGhZ?oc=5",
+              "source": "Coinpaper",
+              "publishedAt": "2026-12-18T12:43:31.000Z",
               "kind": "news"
             }
           ],
@@ -1534,10 +1599,10 @@
           "cik": null,
           "weight": 1.5,
           "quote": {
-            "price": 0.756,
+            "price": 0.7651,
             "prevClose": 0.761,
-            "changePct": -0.66,
-            "windowChangePct": -21.95,
+            "changePct": 0.53,
+            "windowChangePct": -21.01,
             "windowDays": 31,
             "spark": [
               0.9686,
@@ -1570,13 +1635,70 @@
               0.7413,
               0.7331,
               0.761,
-              0.756
+              0.7651
             ],
-            "asOf": "2026-12-18T10:17:58.000Z",
+            "asOf": "2026-12-18T16:25:38.000Z",
             "currency": "USD",
             "exchange": "CCC"
           },
-          "news": [],
+          "news": [
+            {
+              "title": "XRP price at Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2tOSnZONW1TSUxtajd6clBKc3ZTMVhFTjlMR3NFVzZSS1ZuSi0zeGNKY1FWU0xzWF9tNmFKSlVFY09VQzE1V3F5YXZyOXFBMUZJcUdyanlLdkUyV2hTRHpDUTRHMWhhYW51cWtCYU43TTNtQUlkeTBGRnJobGJiVVhiaEdRZnJ2MW1DdXYxUkZ4cHhCRG5EQ1J3SWVPeVdzejJHSFFCSlV4b3BJd1BJ?oc=5",
+              "source": "Robinhood",
+              "publishedAt": "2026-12-18T16:09:36.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Why is the XRP recovery losing steam? - FXStreet",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdU9fZmlxNm1PZjlYVTBCRzJGVG5rMHlEM25Mb3B4Wmh4YkFtcUwtLWtPZUJqa1JlUklRamZsVE51Y0VSVTBKeF9NLWxJRkd3TW05eVRxS1FVUTF6Zy1MVmtHRE00V0txbmZxZ05UTlJVdkhVQ0xIXzJIalJSS0lVd0JvZ096QzFNa1VNOVNVTG9oTU12d04xaUxNNUZLbU9UeVE1N0cxTHBUS2ZXTXMxdnJvS3lMMGk5d1JSZ2FVbWVLbko5RFVlTmQ2eXk5VkNyU1h3?oc=5",
+              "source": "FXStreet",
+              "publishedAt": "2026-12-18T12:57:45.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
+              "source": "CoinDesk",
+              "publishedAt": "2026-12-18T12:30:06.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Bitcoin’s year in summary: More pain, less gain - CoinDesk",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDhJQzNEVm1jcTBwUWhfTHdVSExBcXJEcGNTaXdqMklhUUtwTUZfSi14YjJRb2s5M2lKcVhqZmRXajFKcWpnVkNBcUNLSmpLRnhpWVFhU3ZDR0RfaTJaS2FsSTNpdVBrdmEydDFRTVl0SFU3RUhPWWZ2V1pfNWttY01WVFFOSWVMTmQzWDFSTXJ2QzdNa3Aw?oc=5",
+              "source": "CoinDesk",
+              "publishedAt": "2026-12-18T12:22:40.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "How Much Passive Income Could 10,000 XRP Generate in 2027? - Coinpaper",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFVob19LbkgzYTlVeENYX3J1b3Nvbl9PQ1RabFA0N00xR1BGNnRnNndoal9KdmZxeDBfaDh5RllUazh1VkNGNjFCYllhTzNKU2p5Mk5MOGlMalc1aDI2TzJIMDlhMV9MMEV4cm5WdjdoM3hPSlBpN1hPemh3R29BUEZsekRXTnF5Q0RuQkNn?oc=5",
+              "source": "Coinpaper",
+              "publishedAt": "2026-12-18T12:08:29.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXRoNGtzWGxrNlRwUmdHMHFzdFZHcnpGTUNnTmx4aVFNemNtWU42UGgtcGhiTGtZbzI5NkwtNFZzLUE3WWZuVldYM2xpWUp0UTlta1B5NEs4TWRCSDl6S1FWUFBsbVpkTFdUemIxNXhkcUkzcTdqZ1psdzBXMkFkTEVYd2k1Z24yTnBxU2sycTJKci1ITS1TNlR3?oc=5",
+              "source": "CCN.com",
+              "publishedAt": "2026-12-18T11:57:59.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Will BlackRock Launch an XRP ETF in 2027? Its Digital Assets Chief Weighs In - Coinpaper",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0hVX0dsZ2hyV01NUzRBTjBSRDlDY1JWUDJsZUdKVWhKdUo1TGxlc3pva2NldUlsSWpyRERfb2w5aTV4NmJ0UVp0ankzNE1BM2tVakltZmNuWkpzNmpDMWNGUWZyaVBESVM3aGpkbVZHSU1NS2tDQ0tNSk1oa1RZclowR25TQWVIRFUzYlYybnJ3MlBSLS1OQU1wZFFIemo1YUE5Z2Vicw?oc=5",
+              "source": "Coinpaper",
+              "publishedAt": "2026-12-18T11:53:27.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 18 December - FXStreet",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGNCMGs4RWMtUDhXd0xMNFFCSFRwZGF1OEx2R3NmNnVEbTVFbXFYX0FQd1FYRVhaNkpVNUUwRzVMZmhlczZWV3ZNbENOQTl0SmJZV2Q0MGV6UmFxZFNfMDNRcFFGT0NhVmU0UEh3cV9FRDA4TFQtNWE1YVNfX1A5R2ZKb0FuN2l1S0JwT05tejdLVFdYOVBRYmV2RkFGUmhCRnBkVnNmRzZzWkhJOXAyMzVXMGtKWmlWaFJXdTlwcE4yLWZKd21oMGRwOFR0S0g3ZVE?oc=5",
+              "source": "FXStreet",
+              "publishedAt": "2026-12-18T11:49:42.000Z",
+              "kind": "news"
+            }
+          ],
           "filings": []
         }
       ]
@@ -1588,19 +1710,19 @@
       "summary": {
         "holdings": 6,
         "priced": 6,
-        "up": 6,
-        "down": 0,
-        "newsCount": 34,
+        "up": 5,
+        "down": 1,
+        "newsCount": 42,
         "filingsCount": 32,
         "topGainer": {
-          "symbol": "MSTR",
-          "changePct": 9.64
+          "symbol": "PLTR",
+          "changePct": 4.98
         },
         "topLoser": {
-          "symbol": "UFO",
-          "changePct": 2.52
+          "symbol": "MSTR",
+          "changePct": -2.94
         },
-        "avgChangePct": 5.19
+        "avgChangePct": 1.16
       },
       "holdings": [
         {
@@ -1611,11 +1733,11 @@
           "cik": "0001321655",
           "weight": null,
           "quote": {
-            "price": 194.8,
-            "prevClose": 182.96,
-            "changePct": 6.47,
-            "windowChangePct": 24.34,
-            "windowDays": 21,
+            "price": 204.51,
+            "prevClose": 194.8,
+            "changePct": 4.98,
+            "windowChangePct": 30.54,
+            "windowDays": 22,
             "spark": [
               156.67,
               153.68,
@@ -1637,13 +1759,71 @@
               175.89,
               177.96,
               182.96,
-              194.8
+              194.8,
+              204.51
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
-          "news": [],
+          "news": [
+            {
+              "title": "Palantir (PLTR) Stock Is Up 5.8% Today: CEO Karp's Sovereign AI Comments - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmxOeFdkYTFtYm5LVEMzV1pFbVlCUnRQWkpGYjN0NTlUTE1lVkppOFlWdjB4emp3RUpGaVNjSV91d0lFbE96cldVdFVWM0FMTjBETE5uYUdvZW4zM0VLWkdXOUlvaG81Y3BzYjBQNUxZNDRfUGlNUWZqdkh6aHVSWE8xeWFING1TOFNhYm9FNGZITXBIZ1NLQ3ZhSDdZVjdJdk8tQUZrTEw?oc=5",
+              "source": "GuruFocus",
+              "publishedAt": "2026-12-18T16:08:50.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Palantir nears 52-week high as AI trade rebounds on Anthropic talks - scanx.trade",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUs0Z25yMTBFTXdnbEhFOVhNUDV6WXktSmx5azRUSVNvenRMS0ZEV3YxdDdiajMtdWFrcVozZUU2Wjc3Ul84TGJkQzZYSGxXdDJwWkxNOW5UWmNoNkRhbElBNXJud0NRYjdKWlp4TjhHVEZuWm1lZUN0NnlralBtSng1VW9rMW5WblhraEdiUWZUWl9DZVFFTDZsZFN0MnU2ZGpOdHlvenNGWVpzZVp0dnlLVXRNV19oQkE?oc=5",
+              "source": "scanx.trade",
+              "publishedAt": "2026-12-18T16:07:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out? - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFzTTBKVk5aZlhPN2RkM2treE5XYlJuRk1BUF9ZNE16TmpITFFsbVI2QzlaQ0IxZkZNZFEtNmxlWUQxdHZha21hVEpKaUxYbUVwcXlsOVllS255M3NfejIwaUJNMGoyN2JUblpGRTBNY09qcDFZNVJOYzlSbWRFRmo4RnFmZmdHVkVVNzlJaEE0OUIt?oc=5",
+              "source": "Investor's Business Daily",
+              "publishedAt": "2026-12-18T16:06:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Palantir Shares Jump 4.5% as Karp Says Rivals Are Copying Sovereign AI Without Understanding It - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTzdCMU52RGdHaWV1MW1OejRhX2MtYmxpSnM1Skx2NHJmdno3aW5EV3AxWi04blNOVzBhWjF3YXVfSERlQ3NhdnVxUHRubzRxMHFzNFNJZDhvYnlBTzlHTzZMajdBVWRQMmpKMUJSQnRXdVdIZWc?oc=5",
+              "source": "BigGo Finance",
+              "publishedAt": "2026-12-18T16:05:00.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "JPMorgan names Palantir, Shopify, Cloudflare top growth stocks for 2027 - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWw5YVJ4cEVmZ015UlZKb3RuS2VvaE13TVlKOTJ0MTJqQVlqWnd6WU1FTE5TT3JycTdiUThRWE9lZFpnWHVsUkN3bVVEQXVzSXJiUlAxbTU1dGdkRG5qMDVzTHVtQjNvVGU1MHBzVnBvdE1SQ3RVbkhTd2xYbXNwVC1rZ0hVNGhMdWlsal9pYk1IX0IzNWZlNkduSGExYTQzMnpBQzRLTm5tZlNYcTRWWg?oc=5",
+              "source": "Invezz",
+              "publishedAt": "2026-12-18T15:59:49.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What's Going On? - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG9TZ21yWDg4MUhPazdidzg5T0RrX3JZM3FhdzV5Mm44eHhZNURBZW91ZHNkd3Q3WGRpMVhJUTBnbTlLVDl1SDFkUDNIYjAxWExVbGxOZjRqWDhOUEN2WmRobTZRUHpDMmJpenJqZmRqYkhNSndYeUp3ZDJaRkh1U2c2ZXdZa2pSY0J0S3dDQk5YV2QyWjQzS2VVWkpFZ1hNcTZCM2xkeUw0WUtJSnhiS1liSHdvZEZMWnhsa1BzUzl2YzRSX29aV2pR?oc=5",
+              "source": "Benzinga",
+              "publishedAt": "2026-12-18T15:41:56.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Palantir Technologies Stock (PLTR) Rises Friday; CEO Alex Karp Discusses Sovereign AI - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+              "source": "TipRanks",
+              "publishedAt": "2026-12-18T15:34:47.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Why is Palantir stock surging today? By Investing.com - Investing.com India",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc01FOTZoOUdNRXo1ZVZNTFJzQkF1aV9fY29sZGVZTjhZd01DNnVuYWVRdXI0dnlZWHNvRUpMdS13N1lILU04TlhiNmhBRlRHQVRNc05uaWJudDhzNW5Fbmh5VC1mRTJ4UDdBZzhMX1JWMnpZVDN3dWhXTmxuby1seExGV0lvNE0zS0ZGZkFvTHFXZldIQnFwdFRXVmk?oc=5",
+              "source": "Investing.com India",
+              "publishedAt": "2026-12-18T15:34:15.000Z",
+              "kind": "news"
+            }
+          ],
           "filings": [
             {
               "title": "4 — Palantir Technologies Inc. (FORM 4)",
@@ -1735,11 +1915,11 @@
           "cik": "0001050446",
           "weight": null,
           "quote": {
-            "price": 58.8,
-            "prevClose": 53.63,
-            "changePct": 9.64,
-            "windowChangePct": -34.9,
-            "windowDays": 21,
+            "price": 57.07,
+            "prevClose": 58.8,
+            "changePct": -2.94,
+            "windowChangePct": -36.81,
+            "windowDays": 22,
             "spark": [
               90.32,
               86.13,
@@ -1761,13 +1941,21 @@
               59.05,
               56.76,
               53.63,
-              58.8
+              58.8,
+              57.07
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:43.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "MicroStrategy Buys More Bitcoin Under $48,000 Despite a $24 Billion Paper Loss - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kdlhxdkMzalRvME5aV2R1UGhGQy0zbHlKVFVkQTAyVloxMk5GLVZHTFc4OW1acGdyNzZqSGUybmtleHNacXdJVzRVYkFmTWdOc21tZ28xY3VpTnRSOTJubmF1NzJVVm5idWpFWEJmV3VtS2s?oc=5",
+              "source": "BeInCrypto",
+              "publishedAt": "2026-12-18T13:19:17.000Z",
+              "kind": "news"
+            },
             {
               "title": "Peter Schiff: Strategy (MSTR) Can't Survive Bitcoin Below $20K - CoinMarketCap",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG16LXZ1SnR4Sm9JcEQ5NUJTZGRnNmRBMmQybVluT2Y5NHJSbm5uYzlOT3NQNG1zOUFKVjQ2RXJuQ0ZaUlFVZmFsUjFTVFZpMURabkhBWGpCSWxDUEgzZEVWdzVpMGJrZWhqZXZCSXRPZ05kYjBZQ0d3VXQ3UUNZaFRrS3plRTRPY2pDaUZrYktFWUx6d2NPcg?oc=5",
@@ -1815,13 +2003,6 @@
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0ZhN2UxcE05RzNJX05YZ19IOUhJZGN3dzV5T3RwWFJSY2IwYy1DNHZ0RU1qaGlIckVuOHZtdVc0Mk10Rk95bWxsRjVHSGxUdW1fZnBEMjY4ajRMZXVnNVk4RG8wRnFTQVRvMmkyR0RlUEpKTHVoNF9BS0FxaGtnWEppZE0xUzhjam03bG5WcHRuWHZzaEhPVUgzVzE?oc=5",
               "source": "深潮TechFlow",
               "publishedAt": "2026-12-16T16:43:44.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "MSTR Stock Price Prediction 2026, 2027, 2030 – 2040: Can Strategy Inc Stock Reach $500? - Coinpedia",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmw1VllveENETFNwWHZxR1dTcmZIdkNKOVhuZGhpeTZfNWtTczNuZVh3czNuS0pXNG9GTDQ5MEdHdmZWZkd5TVY3bTkydTAzMmFXYS1McFl6T3luUXR4UTg2bHR4ZEFRcW1fU1RDRTktbDVWS1NCNm4tZkZfWTMyVzRnOWhCQkxnaUHSAY8BQVVfeXFMUDdWTkpabjREalZQS2NDcmRTNWxZTmpMa1RiWUJLSGRNanI2UnpWS3hDNVI5cWFzcGUzcGdiVk1pNDJzQXh1VWF1TTlqU0tZOUtQUE5qdm5VVTlHQkp2VkozQl9hZGF4dXUwVEpaRnhWR2lxay1Cb1hFTGpnWXdUTHMxZDBIUURMZVd2c1gwRkE?oc=5",
-              "source": "Coinpedia",
-              "publishedAt": "2026-12-16T05:58:22.000Z",
               "kind": "news"
             }
           ],
@@ -1916,11 +2097,11 @@
           "cik": "0000789019",
           "weight": null,
           "quote": {
-            "price": 439.2,
-            "prevClose": 422.29,
-            "changePct": 4,
-            "windowChangePct": -13.59,
-            "windowDays": 21,
+            "price": 450.26,
+            "prevClose": 439.2,
+            "changePct": 2.52,
+            "windowChangePct": -11.42,
+            "windowDays": 22,
             "spark": [
               508.29,
               498.3,
@@ -1942,67 +2123,68 @@
               428.19,
               422.28,
               422.29,
-              439.2
+              439.2,
+              450.26
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
             {
-              "title": "Why Microsoft stock is becoming a Wall Street favourite for 2027 - Invezz",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjFXaDI1YmF2cy13NDliN004MGg3T25uNmtxZld2LVdFVkZ6QndXMWxKR1ltTzhuZEVaSGhULWFvWG1yWDFUVmdpWHk0b0VBV0w1dUdtU1Z5NkdoSHd2RVQ4c3Y0eXFCVWRKNnBwUGpNLVRRM0ZXVi11dWlqWWZjd0t5UVJHc1NTYnd5dkFxay0yY1h2V2hQYlJ1cmxVR0VsVXpEU3pR?oc=5",
-              "source": "Invezz",
-              "publishedAt": "2026-12-18T09:58:29.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How - TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMVBnWVpVSU82SmR1eG8zWl85SVRYSm5hdlJDTEo3TF8teDM2V09OcVd5N1V5bEdXOTdPM0lkcDVqM2t1cVpEdWxBYVEwZzdKVlZhYzF2ZTUxeUcyamRzQ29Db0o4VVg5YkxoR3BscnR6SC1hLWNlS1B6LUdKUE1xMTBYREZWdVNlLXJuZ1Yyek1NQ3pVaEVlTFA0czN1b2R6cXYzeEN2Z3pZMkV6ZVBHajVFeFFvTFJZUElJZi1wRGN5VG5yS0xmVQ?oc=5",
+              "title": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback - TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVFR1XzBsOGtwNi1GR1ZxellzRXNZMnVDb3p6VEdwU1VQUnJGU1hHNGwxZ2tYSkxDRUFVSW1sQkNfMGNDTnZBWE5qYnY0QkpJc2lBcTAzOGlvM0VwSVdGa1ltMlU1N1VJS29uVGhzYnpSMVFwQnRPLXQwTXNXYUxjX0VZcWx6NEFTSHU2T1BJaGo3YzhhV1RFbEl6WGRkY0l0SDNPR3E2RC10d2x5RUFfWERMS0cyWENoekhmWDg2NFRydVRDNWtFaURGOUNoR05Ydk1sN21iTHRQcnp5WXFhOFN4M0U1ZHlpLU5rdTNhY3FFVHFicC00RjR0andOMlZvaVktZWQ0X0Fzdlk?oc=5",
               "source": "TIKR.com",
-              "publishedAt": "2026-12-18T09:38:06.000Z",
+              "publishedAt": "2026-12-18T16:12:22.000Z",
               "kind": "news"
             },
             {
-              "title": "MSFT: IIS Flaw Forces US State Department Systems Offline - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0dxQ2hrTWlfUHFDUG9tOWgzcU9QNEdVUUQ2TXl6TWlSQ3NGa2VLUUk2RmpVdG1BNUZhWHRYcmFqVFhIcmRjT0lVVFhQLXFaMHJFc3kwNXhOQkRXcXZqaHhuLXMxb0lhcWdEM3lfRTc3U3dkZFFPYU9VVG9BY01XcGNXZU9yV2hwdVE3VU05UTd6UW0tN0FqVnV4VQ?oc=5",
+              "title": "Microsoft Stock (MSFT) Rises amid the Reveal of a Special Holiday Gift for Xbox Game Pass Subscribers - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN21WLWNmRjAwTnhKX1l5TTVYVEhmYjFPY1ppa3pPb3AxZDFFN2VUQ2RlLUxtU1BJRlJNZFlITm9jdWFsSGhBNWJQbV90WGo2NUpYVl9mY3JEaXBiWVBXenNWWklaVWw2akc3bkZJQ3NfRjhMTEJQeERyUXl3bjFPeWh5TXM3NmFub2luR1MwOVBQSThPdFJHeHJmdFVzcDREZ2diVEJVTmFEejNXWTVrTVZPY0g2R3B1dXpnaVBGNllDdExtc1F1Mg?oc=5",
+              "source": "TipRanks",
+              "publishedAt": "2026-12-18T16:09:09.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "MSFT Shares Lag Tech ETF as Citi Trims Target to $650 - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGdVUXF5MFhRSmlMSGdRQjRDdk5EVEVnQ182WEdJb1gzand0aHl2eU5VRE5LbnlISFVONFRVQi1xQlV5aVhwU1lWaFdXejVLTUI4ZXk4ZGFmaV8xRUpmRnhtZGhwN09HcUZJX3g4bGx6V2ROU2tZR3ExekVjVUpncV9BWlhCOVQ3S0NCQnh2Q3FXNnFPUWc?oc=5",
               "source": "GuruFocus",
-              "publishedAt": "2026-12-18T09:03:19.000Z",
+              "publishedAt": "2026-12-18T16:08:50.000Z",
               "kind": "news"
             },
             {
-              "title": "Is Microsoft (MSFT) Fairly Valued Following Its Bosch AI Car Partnership? - Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWmRVYmN0SnpHNXl0OUFTVUhWMTBWa0pZelUyMjFKY3BJTFdpVWFWcU9LYW96MUZOMmFLNWxfWjM0Zzk2MTRpVVBXM0c3OElBMzdOSXU0czJEUlEyR0RWUWIzMTRBZzZMUFJ5R1RrREZTVlEzUC1LeHA5dEM4VU1GZkF0d3ktSkFpVUk0cVpLYmVmWG1xZnRiMWZfcVAtVGVpR1NuOFktVUI1WHBNYmxqSElxTmtuMVgtS3ZxRjI4ZlJESE1leUFZ0gHMAUFVX3lxTE9aR3R0cFoxd0c4TktHOWZNRUE2WHhZbUFTRWhrcHc1M2ZUV1lnSkI4dWRmQTdBdHNhR1hnNjU0V3hqZjFBNlBWd0VtS3Zqdm1pOVBrREg0bmhXbmhLZWxlZmlKemszRDZPeTBkRVdRdFBqamRJR0dlQUVPNk9PaEJHZmxtbG41X1FTekxJM2lZMUF6N2R6Zk1qUlU4Mm5lLWVZWDdET1JjeTR3dmtNcG5uVGwteUtlZlB1cVBGZXdRYzU4WUFETkZQTS1oYg?oc=5",
-              "source": "Simply Wall St",
-              "publishedAt": "2026-12-18T08:15:30.000Z",
+              "title": "Neither MSFO nor MSFU Holds Microsoft the Way Most Investors Assume - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzl5WGMxRTdJRGFVWXFBS3B3UjRKNkxTd2hEenBITElmUG0yT0szVnVjT2hPTTR6Z1M5LTFlcy1KWm50TUFXUVNHTGh4czBTaHVEZk5FaFZsWTB1Yl9LZ1RnS19QaTBtOFcyY1ZJbGZzTktVclpqcEI1UklOODBqbTJrdlhfYkozS25vWWthNENUbjBUeDJSRkFCUG1VOWFvM3VNT21uMVZfZzNyakhsWnJhaldEZw?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T15:43:00.000Z",
               "kind": "news"
             },
             {
-              "title": "Ackman Calls Stocks \"Absurdly Cheap\": S&P 500 Forward P/E Below 17x, Heavy Bets on Microsoft and Netflix While Passing on Nvidia - BigGo Finance",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQ080d0xvc3lUTGJhYl9nMWxpVU5fa2IxTnhta3BtN2lmbDZBSDB5N2k2UEM4cUQ2a3Bka1AzemJTaExYendWdjVJN3ZCbjFWamh5eFdpTHhLc3Z4eDVtWllyenA4RzlYWUZqMFFqZEdwU2ZVSnc?oc=5",
-              "source": "BigGo Finance",
-              "publishedAt": "2026-12-18T03:25:00.000Z",
+              "title": "Microsoft faces near-term risk on M365 growth, but well-positioned for long term: Citi - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaW1HMHZOWHhNalAyRjdvM2w5d0w2UUFuUXBlZnZpSUJvLUhHYml0My1iLUU4VG9yXzhnMUJHN1l3VFp5TFA2SlNseE5McEEweUFHbjlKNG9HZmNaNWR3cXQ1bVViblNTSkdnQmlDZ1B0Umo3RW9IR01GSnFvbkJMTks1dEJfWXlQSzk0UEplajdnTGlCWmM0eXhBMkNMdW5kMGJWdXlPVk95aUU2eHJwVF9SdDFUSmh4WFdjY1gtaw?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T15:42:47.000Z",
               "kind": "news"
             },
             {
-              "title": "(MSFT) Copilot Paid Seat Growth Slows, Usage Surges - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3ZyR0VyTzM4M2dwb3dYaHYtakExc1A5dkgycUVFN2drUjJkWUtmeURSZlB6akpMMEg5TFlNcXVzejB5YjhzVV9uTmptcGVtcjBRV0FPMFlmNlh6eWN2Y2ZJdVlHeE85eDdkYnNGSk5XY1JRZVB2cjVFZDluRldiOHk0OWI0WFpSUG5GbWYyb3c?oc=5",
+              "title": "Microsoft: A Strong Buy With A Particularly Attractive Risk-Reward Profile (Rating Upgrade) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3NyejRJMnZFWnBnWm1PdDd0dGRRN19TdTB6U1JlMHczVklmME1DcE93SUVaSm96MXJ3UUZhQm1SVDF5WjhRWVJsRmJ2eDRtMlJEMTFnZFdmTUZQeDUzRkQ5ckxEcnkyYWdsOW5IeTliTVRKRThzZFlQYndGU3h0QktvaVZJak1uVWFFSERlMUIzVEtGaHdmTGpJOVh3MDNWQlI1eDdIMHoweWFpWldkVmtFM0o?oc=5",
+              "source": "Seeking Alpha",
+              "publishedAt": "2026-12-18T15:26:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+              "source": "Barron's",
+              "publishedAt": "2026-12-18T15:16:08.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Bill Ackman has a bold message for Microsoft stock investors - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd1N1eDZFb1pfUmozOW10c3MwcXQwWFBhXy16cU8yWUwyUXpmQUVqNzN0REtMXzUtQXRfTk8xWWlOLVZsOFp3MFFqRzJ3MXBIMkJmZjZYUTdRaTFkLUdxOXNWSkRuaHJuaG0tRTI0VkNyY09aUklNd3RUZllvMWVtTlZCOHZJU2NNOVM3Q2JSMDUwdm1oZEhDaDRjZUh2cjgz?oc=5",
               "source": "GuruFocus",
-              "publishedAt": "2026-12-18T02:08:28.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Microsoft is Morgan Stanley's top software pick for 2027. It was for 2026 too - investingLive",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjRPTUdwRjVWM2hZM185M1ZFcGJocHA0aWhZWldIOE1Va2N1MkNQX3lZdWVwTHNWS3ZfZ3kwTzNIMEtBTnlyVFpYV2pRWV90M0ZvWFNrSjB0enRnV2NSLUFDUUxacGwzWTc2aTlVUWJZTTA3TUFVaFFodHJqdHpMRW54VFdvTlN3ei1GRlJIamVicEs5Nk9aMjd5a0VfODlwUURmNHpSeWRQM0pjamgw?oc=5",
-              "source": "investingLive",
-              "publishedAt": "2026-12-17T23:48:40.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Microsoft (MSFT) Jumps 4.0%, GF Score 99/100 - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GYUtFUGYxbEY4N1FueVlnbEdRRUEyU2ZTSlljWmlfaUN3dmxsMTYwelpQZGpfNlVKWWlBSlFHT0dPV3RmYXdFVDBEbVNMQ28?oc=5",
-              "source": "GuruFocus",
-              "publishedAt": "2026-12-17T22:14:02.000Z",
+              "publishedAt": "2026-12-18T15:00:00.000Z",
               "kind": "news"
             }
           ],
@@ -2097,11 +2279,11 @@
           "cik": "0001652044",
           "weight": null,
           "quote": {
-            "price": 279.92,
-            "prevClose": 266,
-            "changePct": 5.23,
-            "windowChangePct": -0.89,
-            "windowDays": 21,
+            "price": 281.45,
+            "prevClose": 279.92,
+            "changePct": 0.55,
+            "windowChangePct": -0.35,
+            "windowDays": 22,
             "spark": [
               282.44,
               272.66,
@@ -2123,13 +2305,28 @@
               266.59,
               262.57,
               266,
-              279.92
+              279.92,
+              281.45
             ],
-            "asOf": "2026-12-17T21:00:01.000Z",
+            "asOf": "2026-12-18T16:25:44.000Z",
             "currency": "USD",
             "exchange": "NMS"
           },
           "news": [
+            {
+              "title": "Google (GOOGL) Stock Price, News & Analysis – Page 164 - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUmdkX2lHLXFackpsNGhSUGRvVWt5T3d1dEV4SjE5SnZGMjJsUEVyUGFMRTgzeV9lbldLc1gzN1NqMWpGb0tjY0xnNUFrSVZZUHVFZmRtTTN0NW8?oc=5",
+              "source": "24/7 Wall St.",
+              "publishedAt": "2026-12-18T11:42:23.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "ETFs Bought $1.25B of Alphabet (GOOGL) on Wednesday - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjRndUZXdlN3X2tVQkQ4bVFKdmtzSmRCaTFrR0IzbzcxZGpMNUNUQWRXeXhqa0loc08tZl9sbGtvaG1VeTF0WV9kcWlOM0FEYlQwbWVBaVRGbFhSQ1B4SVduVlhsdHk5QUZHOVMzRGg3M1NXRllDTEdFRHVrQUlZT2piY0FqV1FGc1RxWEgxTQ?oc=5",
+              "source": "GuruFocus",
+              "publishedAt": "2026-12-18T11:21:51.000Z",
+              "kind": "news"
+            },
             {
               "title": "Alphabet (GOOGL) Stock Could Be 48% Undervalued Following $1B Privacy Settlement - Simply Wall St",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJUSUtlQ19zTll5U1FwX1g3TG1DZ000eTIyTzlJRkN1TU5IT2JEVzR6WmlYYk1DR0ZLSS1RSE5DN0RDRDcyTlZYeEVwZEpqeTVZNlVLd2kxRzJuZDNZQ2pSVXJ4dEJ4cXY1U3FhNlpuUzJRSE04QVZGUnJDeWgtRWJHamxMU1RuLWRQX2xHYVlIYi1hYVJ0aTMtdm0tRE02WXpRN2VyckpwY1J5R01WaG9KcG8xRU5rSVgtTnZJVEZkam_SAcgBQVVfeXFMT3dybzNUTWxwMjRwUW0zQi1iUGhsaGhTMnh4TkI1ZXdqcWx2b0RfVm95UXdSc05WX1VzNElJTjIzblY4VVU0RUl0SXQ3VUp3NXh6VVIzTnBpdHZOTGxSeHk0aHg4LWxYdTltUDdCTHJpZVFwUlhXZ3k5UlFCOEFiNUpxeW9pWHRoaVNZZGR4TThoX1pHTmRrWkNDNjYyMDVLRE9jOWdPSFhlaXdhOXVLQ3VXaGREbVFEdHdFUGsyU016cm5sOFFUeXg?oc=5",
@@ -2153,9 +2350,9 @@
             },
             {
               "title": "Alphabet (GOOGL) Up 5.2% and Still Undervalued - GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmtyUTV1Rk1FT0xTRTVLMVFxVlhsZTNiSHlHMi1vVWdoZEdMdEJyajF6U3N3MTJGMlJ6cVh5WURMYTlGNlhFbHhUb2pCMXdxQmMxYWpPWmM1ZUtKWG1FbEFoa3YzYU9oVUtseVBraTRIODdtaC1mdEUxUGJtSWZ0UFo3VEdRV3E5?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YVGctR29jRmstdzhXZk4xVVNISURPTEtxUnA3dGlURDNDRG14Q0wzLXJpRzFpSUw2SmptaXctZ3RuMEJLV2l3OTUwYVN1Sjg?oc=5",
               "source": "GuruFocus",
-              "publishedAt": "2026-12-17T23:15:00.000Z",
+              "publishedAt": "2026-12-17T22:14:02.000Z",
               "kind": "news"
             },
             {
@@ -2170,20 +2367,6 @@
               "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0FHVHJfTnczR29BSW5ENEhxVnh0czV2aVBLLTBDMmYyZjk1ME8xajMtN0FQaXRzd3V6cmlyUWV4X2NZMzEwcHd1NFV3dzZLam5NWnhTd2VBXzJmVkhvTmJZeG85T3RuUEN3cnVDN2NOX21xdWxPVW0xM2p3SnIyNFZJNTVoZk1mb1ZIT1FDU3ByZFpTQXN6UnF3?oc=5",
               "source": "Seeking Alpha",
               "publishedAt": "2026-12-17T21:05:33.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEZGN1ltU2J3b2o5VE5zTVRhb1o0c0drbml6bGRvTUxycHJHUEJtUGtxUU5Tc24zT3VhazBZbUZoOVlhSUtaR1hkSmZhTXIyS1VBbkNzY2U4aFo1cjBuTzk2NFhiNFc2T2U2ZEdCOG0zY3BXd2gzdzdCZTczUEJXZ2ZYX0kzZ1ZXbEJBTVc5MDVycUJreVNHcHNfNXhxakduNDJWWUw3ZENkTU1nNUp6VnRFY29DX0hPNUpEcDZHYUgtX2xCUXRBaDY0ZEJ6dTJNWENzQV9VOA?oc=5",
-              "source": "TradingView",
-              "publishedAt": "2026-12-17T19:17:49.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Why Is Google Stock Up Today? Alphabet Jumps 5.21% to $279.87 as the Nasdaq Rallies 3.94% - Around Prague",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSURtT1lpTzdBSXAzZjhLWi1XdDNBVlVqcFhKSHVzNjBFcHdWTHhCRThrX29SUkcxVE43dGxQTnhVS2EtczN6dXREa2d5UzRwSzE2QjQzV1V2MjZPNnZEQUdCYURHNFVUSkwxanFKb0YzM1ZoRVNMdjFOeVJnTWxJbGc0T3VJNm5OdUpLaFl2aXl0a1h3S1ByUE1EWHpwVGc4dDJmLWYwX2ZsdDQ?oc=5",
-              "source": "Around Prague",
-              "publishedAt": "2026-12-17T18:53:15.000Z",
               "kind": "news"
             }
           ],
@@ -2278,11 +2461,11 @@
           "cik": null,
           "weight": null,
           "quote": {
-            "price": 660.95,
-            "prevClose": 639.83,
-            "changePct": 3.3,
-            "windowChangePct": -1.54,
-            "windowDays": 21,
+            "price": 669.28,
+            "prevClose": 660.95,
+            "changePct": 1.26,
+            "windowChangePct": -0.3,
+            "windowDays": 22,
             "spark": [
               671.31,
               658.01,
@@ -2304,13 +2487,35 @@
               641.02,
               633.02,
               639.83,
-              660.95
+              660.95,
+              669.28
             ],
-            "asOf": "2026-12-17T21:00:00.000Z",
+            "asOf": "2026-12-18T16:25:42.000Z",
             "currency": "USD",
             "exchange": "PCX"
           },
           "news": [
+            {
+              "title": "VOO ETF: S&P 500 forms bullish pattern ahead of quadruple witching - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGxZSjZqQ04tVGlodjluaUlndGVCNGladDNfdmNvMkhmV21DOVZYaEVIREZxckJtNXJNc0s4eEdOVFFUVDVWYklBMlhuUXk1NVpJMjV6NDI4NHhwdkdrcUF5ZXh1RkdMWm9ROThkekFFVTJDc1JneTVQbENGN3JVUWpRaGY4TXRMU0pyN191SHByYTJEcnBZVGF4bVNfVlQ2U1E?oc=5",
+              "source": "Invezz",
+              "publishedAt": "2026-12-18T14:58:33.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "Owning Thousands of Stocks Doesn't Necessarily Make You Diversified. Here's the Problem (and 3 ETF Ideas That Fix It). - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2VnZmtwRG95T2xFQ2ZZZ3BtOFRYd096WHlJZ1RKT3ptSG92RXRPdk41UGdLY1FQZFR1ZWJJaTUwSG9hRHg3TVhjR0lJRWhWR0d2NjA4dzJDeWR1bkE1RDNuUlFHN0Y2MUNOZTdJV1VIaTFQd0swU3A1Slo3T0RxRlZ4cFNSY1Q5MUU0elUzb0R6M1VIN05rODFfVi1Gb0l6c3FVb2I1dkMzLUdq?oc=5",
+              "source": "The Motley Fool",
+              "publishedAt": "2026-12-18T14:15:02.000Z",
+              "kind": "news"
+            },
+            {
+              "title": "How $1,000 in an S&P 500 ETF Could Have Grown to Over $3,700 in 10 Years and Why Returns Could Slow - International Business Times UK",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2lDSGwwRzM2bVVpN2xzS2QwUWtqSnMwUTZHMk1hanJjSVA1WDJhdkFWb3htaUZ6UElXQzlLODc5dFJET0hTMDl5YmNsa1FkcDFCM2hSa2ZxN3d1M1hTN01hcVdVbDZrcGo1RXZlUHExWktKQ210RVc1bnVzaGE4ZUl3?oc=5",
+              "source": "International Business Times UK",
+              "publishedAt": "2026-12-18T14:07:35.000Z",
+              "kind": "news"
+            },
             {
               "title": "Your S&P 500 ETF Might Be Hiding a Sneaky Risk. What Investors Need to Know Right Now. - The Motley Fool",
               "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTVaTmZ2TG1KVFNHY2ZUeDhzcldTSXJLVU5pR2owaXpubFo4c2F4UmdJNVJ0eTBIMW9pVVlEc3pKWHVMODYxanQ0QjQxSmNWak9aWVdZMm40Q1RXcVJNUE1vemc2YVVIVGRQYWE1cnhOYXowMnRYTzYzQlZMZjBKcmNBYU1IRThHLUptNTV3dktCZTVscDRDRWxPOGNjNE1ZYUx4V1VUOA?oc=5",
@@ -2326,10 +2531,10 @@
               "kind": "news"
             },
             {
-              "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3FMVDVITlFYM3VnZFdZZk41OUR3Q2xZbGl5aW14Nm5lcFZocXZiVFRpTnN2blIwc3JwYXdSMDRwR2pKbkxuWU9GLXd4NU04YXNVMHY4dmg1blFXVF9TakZobDcxa3BMenc0blRkM2QtejV4bzBVSW1ZU2hjaFA0dlpsLVJBdFVnTW42N2I0R19JLVQtX0Zac0xIRlo0SGRsdWNvSVFObHIyczVy?oc=5",
-              "source": "The Motley Fool",
-              "publishedAt": "2026-12-18T04:00:00.000Z",
+              "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnFZd2RpcnVIeUVURWVmSkh2M1JWYkNIelgzcmNzVzF2X1FDeWtLZ2pDWHEyNHdoQV8xV2t2Ui1aNWVOWHJ2aldqZXFOa2hoanZ5bUQ4b3JSRXp1OXdPWVlJVFFQYW5JXzdYWjlmdzAzR21Tem1ySFVGNzNHdXRWTmtCNjhxSEtnNE9CNGlB?oc=5",
+              "source": "Yahoo Finance",
+              "publishedAt": "2026-12-18T04:20:00.000Z",
               "kind": "news"
             },
             {
@@ -2345,27 +2550,6 @@
               "source": "The Motley Fool",
               "publishedAt": "2026-12-17T19:00:02.000Z",
               "kind": "news"
-            },
-            {
-              "title": "Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026 - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcUNYaXpEdmdnemhmRVlVbVFXOUgwbFZtYlpjOHZxR2dtZG94b2xLa0hlY2dkRU44TG9oRno2VWlXNnRPUUEtb3otZ1NpYW1CdVRxWS1YeFg3aTdoVXM1clpkb1M3QTFrZ1ZuZ3VwbUN1LW1vUW1NWE5zOVFYc3Vxb3pfSjhraGJ2eThZNV9uVEVzeGVIa1U1aEc2TU5vZE1ublM2ZWpWeERhaVR0UUU2cDE2T29JZHI1dk9EQXVfdG8?oc=5",
-              "source": "The Motley Fool",
-              "publishedAt": "2026-12-17T17:43:10.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "The Smartest Vanguard ETF to Buy With $500 Before Year-End - The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFMtRHYxTk5sXzhxY2lMYkJ0N3RMY3FKUnU3d0dTNjYwZmZyQTZCRjQwUHFWckxlRllLYzhGT2daVTZ1eUJ4M2ZKakJHLU9XNlRaREt6TW1CbFlqSERSdDdZem9yT3lnVWJxaWwwcF9lV01XTXNfa1NTVWFlMXlSTkJ3SmZDeDJieUl5ZUVoWUswcEVRN1B1OXlEb19aYzhhWENMaUNR?oc=5",
-              "source": "The Motley Fool",
-              "publishedAt": "2026-12-17T16:00:02.000Z",
-              "kind": "news"
-            },
-            {
-              "title": "Prediction: This Unstoppable Vanguard ETF Will Crush the S&P 500 in 2027 - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTFLOGthLWxVOWYxMGwtaVJMUFZ4Q25YM1otOUVDYmhBV3A2LWVEVnVaY2tubkV0TWJWSVlCeElQWkdOb2tpeHlNSW1pV3piRFo3M3NnVm5ta3R3M1JVWWhSX3pndTV4bUthd2FvUkk4S2pGWmlnMjZ0TXB3VGlPT0gtSUN3OVA5WGh0SF9qZ2lqVW9GVDVrQkg5ZlktMVg0b29KSmVTemNNdw?oc=5",
-              "source": "Yahoo Finance",
-              "publishedAt": "2026-12-17T12:32:02.000Z",
-              "kind": "news"
             }
           ],
           "filings": []
@@ -2378,11 +2562,11 @@
           "cik": null,
           "weight": null,
           "quote": {
-            "price": 39.87,
-            "prevClose": 38.89,
-            "changePct": 2.52,
-            "windowChangePct": 2,
-            "windowDays": 21,
+            "price": 40.11,
+            "prevClose": 39.87,
+            "changePct": 0.6,
+            "windowChangePct": 2.61,
+            "windowDays": 22,
             "spark": [
               39.09,
               37.97,
@@ -2404,9 +2588,10 @@
               39.17,
               39.13,
               38.89,
-              39.87
+              39.87,
+              40.11
             ],
-            "asOf": "2026-12-17T21:00:00.000Z",
+            "asOf": "2026-12-18T16:25:32.000Z",
             "currency": "USD",
             "exchange": "NGM"
           },
@@ -2415,7 +2600,7 @@
               "title": "Procure Space ETF (UFO) ETF Price and Holdings - Business Insider",
               "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEFBZjZvV2F1Z2RUbHdyTm82NkhaVy1kUkx6WHZrdHNIUnYyc3I3SFBCMldKMmh1TFVBMFZINFpWZ2NHRWh3ZjhPQ2ZWTHpGNkdEVHRmSEdRSDBtd2FSS1g1TXB3Mmp4ZllQVmI4eEgtMFlmQUFOcHpzOGFxX2lYdg?oc=5",
               "source": "Business Insider",
-              "publishedAt": "2026-12-11T21:15:01.000Z",
+              "publishedAt": "2026-12-17T21:15:01.000Z",
               "kind": "news"
             },
             {
@@ -2433,244 +2618,244 @@
   ],
   "latestNews": [
     {
+      "title": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVFR1XzBsOGtwNi1GR1ZxellzRXNZMnVDb3p6VEdwU1VQUnJGU1hHNGwxZ2tYSkxDRUFVSW1sQkNfMGNDTnZBWE5qYnY0QkpJc2lBcTAzOGlvM0VwSVdGa1ltMlU1N1VJS29uVGhzYnpSMVFwQnRPLXQwTXNXYUxjX0VZcWx6NEFTSHU2T1BJaGo3YzhhV1RFbEl6WGRkY0l0SDNPR3E2RC10d2x5RUFfWERMS0cyWENoekhmWDg2NFRydVRDNWtFaURGOUNoR05Ydk1sN21iTHRQcnp5WXFhOFN4M0U1ZHlpLU5rdTNhY3FFVHFicC00RjR0andOMlZvaVktZWQ0X0Fzdlk?oc=5",
+      "source": "TIKR.com",
+      "publishedAt": "2026-12-18T16:12:22.000Z",
+      "kind": "news",
+      "symbol": "MSFT"
+    },
+    {
+      "title": "XRP price at Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2tOSnZONW1TSUxtajd6clBKc3ZTMVhFTjlMR3NFVzZSS1ZuSi0zeGNKY1FWU0xzWF9tNmFKSlVFY09VQzE1V3F5YXZyOXFBMUZJcUdyanlLdkUyV2hTRHpDUTRHMWhhYW51cWtCYU43TTNtQUlkeTBGRnJobGJiVVhiaEdRZnJ2MW1DdXYxUkZ4cHhCRG5EQ1J3SWVPeVdzejJHSFFCSlV4b3BJd1BJ?oc=5",
+      "source": "Robinhood",
+      "publishedAt": "2026-12-18T16:09:36.000Z",
+      "kind": "news",
+      "symbol": "XRP"
+    },
+    {
+      "title": "Microsoft Stock (MSFT) Rises amid the Reveal of a Special Holiday Gift for Xbox Game Pass Subscribers - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN21WLWNmRjAwTnhKX1l5TTVYVEhmYjFPY1ppa3pPb3AxZDFFN2VUQ2RlLUxtU1BJRlJNZFlITm9jdWFsSGhBNWJQbV90WGo2NUpYVl9mY3JEaXBiWVBXenNWWklaVWw2akc3bkZJQ3NfRjhMTEJQeERyUXl3bjFPeWh5TXM3NmFub2luR1MwOVBQSThPdFJHeHJmdFVzcDREZ2diVEJVTmFEejNXWTVrTVZPY0g2R3B1dXpnaVBGNllDdExtc1F1Mg?oc=5",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-18T16:09:09.000Z",
+      "kind": "news",
+      "symbol": "MSFT"
+    },
+    {
+      "title": "Record Revenue Can't Save SoFi Technologies (NASDAQ: SOFI) As Policy Fears And Rate Hikes Crush Shares - Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVmNLV2QwYUg1ODRWR3Z2WG4xa1hZb2J3Q1NHdVZueWxaRDRzSWJnekNSaXcwejdiN2hjS2lMUUNxOFdoYk5CRXVpb1E0d2p5Q2w1MFJGX1M4NThuMU42V3VnY1pTeVVfWlhSVnN0QWlsYk9rcmM0RzZKT05nZTFOcEtJSnFxSE93V2h1by1KSkpSeGNPQldleTE1WW1CNXZCWGVrYlNURWRObkhFdkhKbDJJd0dyWHN0ZWJlTUpTS09hb3hEUGZ5Q1g4N3lMVjdlTmRrcXdmdGtycVFHYTB0MQ?oc=5",
+      "source": "Foreign Policy Journal",
+      "publishedAt": "2026-12-18T16:09:00.000Z",
+      "kind": "news",
+      "symbol": "SOFI"
+    },
+    {
+      "title": "MSFT Shares Lag Tech ETF as Citi Trims Target to $650 - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGdVUXF5MFhRSmlMSGdRQjRDdk5EVEVnQ182WEdJb1gzand0aHl2eU5VRE5LbnlISFVONFRVQi1xQlV5aVhwU1lWaFdXejVLTUI4ZXk4ZGFmaV8xRUpmRnhtZGhwN09HcUZJX3g4bGx6V2ROU2tZR3ExekVjVUpncV9BWlhCOVQ3S0NCQnh2Q3FXNnFPUWc?oc=5",
+      "source": "GuruFocus",
+      "publishedAt": "2026-12-18T16:08:50.000Z",
+      "kind": "news",
+      "symbol": "MSFT"
+    },
+    {
+      "title": "Palantir (PLTR) Stock Is Up 5.8% Today: CEO Karp's Sovereign AI Comments - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmxOeFdkYTFtYm5LVEMzV1pFbVlCUnRQWkpGYjN0NTlUTE1lVkppOFlWdjB4emp3RUpGaVNjSV91d0lFbE96cldVdFVWM0FMTjBETE5uYUdvZW4zM0VLWkdXOUlvaG81Y3BzYjBQNUxZNDRfUGlNUWZqdkh6aHVSWE8xeWFING1TOFNhYm9FNGZITXBIZ1NLQ3ZhSDdZVjdJdk8tQUZrTEw?oc=5",
+      "source": "GuruFocus",
+      "publishedAt": "2026-12-18T16:08:50.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "QBTS Stock Jumps 9% as Quantum Rally Lifts D-Wave - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGRVR08zaE9iY3lzUVRRdWpTQnNRQVZ4R1Vremk4Q1Nvb3k1eE1NV0tsMzNQZ1FXTWdIRVVmQ1pyR2VJcmIzTFViTXp2WTZzT1l1V2xHTEk0Z1pabFM1R2M2Rk1IR1NiZHpEMnNGLVJ5b1VRLUJSY2VEUjZYUlBBbHZRM2ZzSTRhLWtKd2FqTQ?oc=5",
+      "source": "GuruFocus",
+      "publishedAt": "2026-12-18T16:08:50.000Z",
+      "kind": "news",
+      "symbol": "QBTS"
+    },
+    {
+      "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-18T16:08:44.000Z",
+      "kind": "news",
+      "symbol": "ETH"
+    },
+    {
+      "title": "SoFi Outage Hits Users Friday Morning as Downdetector Reports Spike: What Members Should Know Right Now - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2NSWmNLdXpSUW9scWktWVRLc0c4WHlOLTlJd25Gd0RSWjlwOERtQWFBWEdWdHhfaXhYVHZiMVhlclh6aXplZ3g2MVpWTkpZLW83bGxJRXRuRXJ1cmZVVHJJcEVKVzhUQzVrMFNlcTBGU21DV185U0thckE3N24xUFRRM1dQenp3ZXJYWFNZeVQ?oc=5",
+      "source": "International Business Times Australia",
+      "publishedAt": "2026-12-18T16:07:18.000Z",
+      "kind": "news",
+      "symbol": "SOFI"
+    },
+    {
+      "title": "Palantir nears 52-week high as AI trade rebounds on Anthropic talks - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUs0Z25yMTBFTXdnbEhFOVhNUDV6WXktSmx5azRUSVNvenRMS0ZEV3YxdDdiajMtdWFrcVozZUU2Wjc3Ul84TGJkQzZYSGxXdDJwWkxNOW5UWmNoNkRhbElBNXJud0NRYjdKWlp4TjhHVEZuWm1lZUN0NnlralBtSng1VW9rMW5WblhraEdiUWZUWl9DZVFFTDZsZFN0MnU2ZGpOdHlvenNGWVpzZVp0dnlLVXRNV19oQkE?oc=5",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-18T16:07:00.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out? - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFzTTBKVk5aZlhPN2RkM2treE5XYlJuRk1BUF9ZNE16TmpITFFsbVI2QzlaQ0IxZkZNZFEtNmxlWUQxdHZha21hVEpKaUxYbUVwcXlsOVllS255M3NfejIwaUJNMGoyN2JUblpGRTBNY09qcDFZNVJOYzlSbWRFRmo4RnFmZmdHVkVVNzlJaEE0OUIt?oc=5",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-18T16:06:00.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "ETH price range on Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT09BaVJyU0FuempnY3FmOTRHQS1qdmJLOWVHcFZNcy1qN1ppeEl2T1JDQ2hCeF9mM1BiMzg3OTJvYlZqQjZwYWd1bEZDS00wbHpDX2N6bGd1RlpTME1wZ0x2SG9NSFYxdXV2NjVWV2tlcUR2MjVyTXZOSWduSzIwQm1YQU9lcDhzNUhPakRoN2RIRTFvNnlRYjZGWEJtcjA0czAyNjBmSjc1b3JMUThVR281cjE1dWM?oc=5",
+      "source": "Robinhood",
+      "publishedAt": "2026-12-18T16:05:41.000Z",
+      "kind": "news",
+      "symbol": "ETH"
+    },
+    {
+      "title": "Palantir Shares Jump 4.5% as Karp Says Rivals Are Copying Sovereign AI Without Understanding It - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTzdCMU52RGdHaWV1MW1OejRhX2MtYmxpSnM1Skx2NHJmdno3aW5EV3AxWi04blNOVzBhWjF3YXVfSERlQ3NhdnVxUHRubzRxMHFzNFNJZDhvYnlBTzlHTzZMajdBVWRQMmpKMUJSQnRXdVdIZWc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-18T16:05:00.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
       "title": "Nvidia braces for a year of government investigations and courtroom drama - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjNlX05JQlZ0NUNzY1ZNSHJ5eUhZUlVlSkdtdnVEWGcwZEdpSldUMGdCRTlGUURNUm4zdmttTExGeHdmdkZNZEZRUEtWUGxwaUZjZnA1VjF0cjJtRGhuU3B6MUpOdng1M1Azd1NYbko4TnByY2ZMVWppQVU3Qi1NaVh2ZU9HdjRiLVpPVk9HMWk1Zk0wUUVORl9GVDF4R2NfNUpkUDVHdDljcWVWTVNmd0tSNkc?oc=5",
       "source": "The Washington Post",
-      "publishedAt": "2026-12-18T10:10:23.000Z",
+      "publishedAt": "2026-12-18T16:02:37.000Z",
       "kind": "news",
       "symbol": "NVDA"
     },
     {
-      "title": "ETH price at 6 AM EST on Dec 18, 2026 - Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0JfYlViNGw1UkZKT29nZVluWDdxdGdGM0RjTnJnMllPaDBMMVlmNzZ2MVlCOEpVVHJPWjVMMFVQZ1BqWjBLelAtX2FTU1g1MkhFOHVncGZscTNSWWlzN1U2NXFVSklXZl9JdkRiY0huaEZ3SE11SVo0UzhMWUg0enJ0cGdxdGo2X0JXNTFMT3hjZ3NyVnU0OXhVeHgtdFdDOHlPblFOR00wTkN2STVn?oc=5",
-      "source": "Robinhood",
-      "publishedAt": "2026-12-18T10:03:20.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "Nevada’s Cortez Masto presses Commerce Secretary Lutnick during Senate hearing on AI chip national security - Las Vegas Sun",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWVGbEFzcURLUWppZDlxWjY5N2dxcDIzSFhPaE10ZkdGLUx2NldNWmwtWUtKSl9QbXFIaWhyVlZpQ3E2emJJbjhHd0txYWNBT2hJR3pYT2xKbnl6bzZpYVVBSmhxM2l6X3p3MHdOcWtTYzAwbktLNnZqVU5KRlZmRWZKVlZPaVg3N1lKTXVpbkViejZLZkJR?oc=5",
-      "source": "Las Vegas Sun",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "kind": "news",
-      "symbol": "NVDA"
-    },
-    {
-      "title": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWtDYm1BXzRVV0xOeDFDZmpNQUl1ZXZlNllNVWg0bWxiYS1CYmg0QnZfMVc5N1ZQeDJ0OGxFcHpyeVhCRnpQWmFrNENWMEdtQWZzNFYtUHdaSDhreWVSWnIyeDBSc3ZXaHpOcHl2YXNXTzNRVjZPVmlvT3dvbVNrb0xoX3pSbjY1ZG5OMEJjVkd1MV9FZUpQSzBn?oc=5",
-      "source": "Barron's",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "kind": "news",
-      "symbol": "HOOD"
-    },
-    {
-      "title": "Why Microsoft stock is becoming a Wall Street favourite for 2027 - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjFXaDI1YmF2cy13NDliN004MGg3T25uNmtxZld2LVdFVkZ6QndXMWxKR1ltTzhuZEVaSGhULWFvWG1yWDFUVmdpWHk0b0VBV0w1dUdtU1Z5NkdoSHd2RVQ4c3Y0eXFCVWRKNnBwUGpNLVRRM0ZXVi11dWlqWWZjd0t5UVJHc1NTYnd5dkFxay0yY1h2V2hQYlJ1cmxVR0VsVXpEU3pR?oc=5",
+      "title": "JPMorgan names Palantir, Shopify, Cloudflare top growth stocks for 2027 - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWw5YVJ4cEVmZ015UlZKb3RuS2VvaE13TVlKOTJ0MTJqQVlqWnd6WU1FTE5TT3JycTdiUThRWE9lZFpnWHVsUkN3bVVEQXVzSXJiUlAxbTU1dGdkRG5qMDVzTHVtQjNvVGU1MHBzVnBvdE1SQ3RVbkhTd2xYbXNwVC1rZ0hVNGhMdWlsal9pYk1IX0IzNWZlNkduSGExYTQzMnpBQzRLTm5tZlNYcTRWWg?oc=5",
       "source": "Invezz",
-      "publishedAt": "2026-12-18T09:58:29.000Z",
+      "publishedAt": "2026-12-18T15:59:49.000Z",
       "kind": "news",
-      "symbol": "MSFT"
+      "symbol": "PLTR"
     },
     {
-      "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFl2cE5SMks4T3ZkUXBBYlFQVE8xVmNPWTVsVlFGaXhkbUR1M0p5RnFBY3R2emFTczA2RXhsU3dxbnBCbERJTHVNRjdac0d4UG9POVNzQzVaNG5UVWJXeXJCY3JSUThMUzB4X0pobnBmUDA3ZkJRQ0ZjM083M015N2duTlBNUmNXczRmZ0hmcnlaYjBuQVJRaUxhUmp0ZUQ5Mjg2MGNkM2pOcktxOVk4?oc=5",
-      "source": "Invezz",
-      "publishedAt": "2026-12-18T09:56:15.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "NVIDIA stock rating reiterated by Raymond James amid China chip probe - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmRhaDZFNnhhSFBOYmdFa1NlaW9vVFN5RU5ROXJKbHJSbzdqbm5SbEI2bElJUXlPUmNaTWpBcnlzMU1UbC1JdXVVVWYzYzgta2VvVmRpVFg1RFVxcGpOQTlST2VjdDBrTWZpZl9iV3kzR1h5ZEExRzgtd25fYWNmOFU4d0JwZm9KR2xiU2FVejk0bzI3RTZlSWhMa2pRVkJqU25KTUJGY2tDUjhTYjFUNjExZkEwUUZuam1TTjZTT01Kc2x6aFR0RA?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-18T09:53:50.000Z",
-      "kind": "news",
-      "symbol": "NVDA"
-    },
-    {
-      "title": "Ethereum wants bigger blocks. Why could a first payment cost more? - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0RLZmsycG5kZ1B4c1NFNllST2F6TU1uWjNOWW9PNTN6cmJ3T3VkWjRqNjJmb045cTlqNHhDbmZST3JOS0dzblNFelVnaHZMN0d1WHRhRFNyaXB1MTFCSEJUWHdwZV9NbDRXMTRFb0tLTVB3VXdOemc4VHVJRVpQZFg2MHdQX05pYlJnREd3?oc=5",
-      "source": "Crypto News",
-      "publishedAt": "2026-12-18T09:40:46.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMVBnWVpVSU82SmR1eG8zWl85SVRYSm5hdlJDTEo3TF8teDM2V09OcVd5N1V5bEdXOTdPM0lkcDVqM2t1cVpEdWxBYVEwZzdKVlZhYzF2ZTUxeUcyamRzQ29Db0o4VVg5YkxoR3BscnR6SC1hLWNlS1B6LUdKUE1xMTBYREZWdVNlLXJuZ1Yyek1NQ3pVaEVlTFA0czN1b2R6cXYzeEN2Z3pZMkV6ZVBHajVFeFFvTFJZUElJZi1wRGN5VG5yS0xmVQ?oc=5",
-      "source": "TIKR.com",
-      "publishedAt": "2026-12-18T09:38:06.000Z",
-      "kind": "news",
-      "symbol": "MSFT"
-    },
-    {
-      "title": "Peter Schiff: Strategy (MSTR) Can't Survive Bitcoin Below $20K - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG16LXZ1SnR4Sm9JcEQ5NUJTZGRnNmRBMmQybVluT2Y5NHJSbm5uYzlOT3NQNG1zOUFKVjQ2RXJuQ0ZaUlFVZmFsUjFTVFZpMURabkhBWGpCSWxDUEgzZEVWdzVpMGJrZWhqZXZCSXRPZ05kYjBZQ0d3VXQ3UUNZaFRrS3plRTRPY2pDaUZrYktFWUx6d2NPcg?oc=5",
-      "source": "CoinMarketCap",
-      "publishedAt": "2026-12-18T09:30:00.000Z",
-      "kind": "news",
-      "symbol": "MSTR"
-    },
-    {
-      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion - The Block",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWRsS2xuc2VLWEdVV213QlJPdUQ0TUtzbVA5Q1l4ck9UdGUwcE9WYUc4VC1HV21MancyNzQwWUJaUTZDZGR1U09wQ0NLZnF3akZ4d24xMEs0bUdIeEJLX05Ra2Y4Zy1NTTBMWFM2dDRwaDkyT1lMaThCVGFqVk9qNTUwc1ZSazh1RV9EcTVlSmQ0WFlSWEllQlgtZUdzLTl4SDB2YlNwdi1XWVJs?oc=5",
-      "source": "The Block",
-      "publishedAt": "2026-12-18T09:19:00.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "ETH price range on Dec 18, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkJaOWZJWGtWSUpnVzNTX0pDLUplLU5aYVBkTTRSTG0zTnNSQ1lYVUhIYkI0X3RzQU5yV2JzelhURDlhMWhYUkVPazFBT3pEX2VKT0tXVWg5TUZfUnBiZUlxVE4tb3NpLXZ1aTNoUENrNmNkZzhEMll0bU44S1loWVRRQXBhMWlHQUxTWjdlUVh3N05ZZU9vOVNxWGJhbmRzbk9mbnZrbWVScXRPR2VPSWhKNkZjQQ?oc=5",
-      "source": "Robinhood",
-      "publishedAt": "2026-12-18T09:05:09.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "MSFT: IIS Flaw Forces US State Department Systems Offline - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0dxQ2hrTWlfUHFDUG9tOWgzcU9QNEdVUUQ2TXl6TWlSQ3NGa2VLUUk2RmpVdG1BNUZhWHRYcmFqVFhIcmRjT0lVVFhQLXFaMHJFc3kwNXhOQkRXcXZqaHhuLXMxb0lhcWdEM3lfRTc3U3dkZFFPYU9VVG9BY01XcGNXZU9yV2hwdVE3VU05UTd6UW0tN0FqVnV4VQ?oc=5",
-      "source": "GuruFocus",
-      "publishedAt": "2026-12-18T09:03:19.000Z",
-      "kind": "news",
-      "symbol": "MSFT"
-    },
-    {
-      "title": "Your S&P 500 ETF Might Be Hiding a Sneaky Risk. What Investors Need to Know Right Now. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTVaTmZ2TG1KVFNHY2ZUeDhzcldTSXJLVU5pR2owaXpubFo4c2F4UmdJNVJ0eTBIMW9pVVlEc3pKWHVMODYxanQ0QjQxSmNWak9aWVdZMm40Q1RXcVJNUE1vemc2YVVIVGRQYWE1cnhOYXowMnRYTzYzQlZMZjBKcmNBYU1IRThHLUptNTV3dktCZTVscDRDRWxPOGNjNE1ZYUx4V1VUOA?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-18T09:03:01.000Z",
-      "kind": "news",
-      "symbol": "VOO"
-    },
-    {
-      "title": "Did Bessent Lit Slip Trump’s Endgame For Nvidia Stock? - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0VlMEI4ZnVZY0xWWkhrZERQQXpueEtrVm1TcS1Uak1VVS1NVXVZZnR3ckdPbzFuWnBGQlAxWWZVdm1Ua3doaTJwTTZzUXF3elMwZ1Y5SUlGMWtKYVI2UFVIQWM3VGZmQXY1SE5SM0NGRDZCMUVIWEM4QVVzUGE0TVpUMXI0SmtoZlF3MmV0OE1QQzNNaXB5NHpYT3hLd2NyN09BU2ZyVmtjZDF4?oc=5",
-      "source": "Forbes",
-      "publishedAt": "2026-12-18T09:02:30.000Z",
-      "kind": "news",
-      "symbol": "NVDA"
-    },
-    {
-      "title": "Crypto Price Analysis Dec-18: ETH, XRP, ADA, BNB, and HYPE - CryptoPotato",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDd6MFJReGhGV09fRHEtSk9DMENOeHBpVXM0TU80Y1lEYVhrYVZlUUZuQWhPNHNWNUY1cnBiVkUzNlRZMHpHQlJYWUpyRS1tRlpYeHgwX0RQMklUT0RaSDZVYzJwMVNyTG53WlBsU3hhbnJ6eUxWeHRCV3Jmb2FRUWhTTzVfQQ?oc=5",
-      "source": "CryptoPotato",
-      "publishedAt": "2026-12-18T09:00:00.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "The A.I. Rally Is Back: Nvidia, Arm and AMD Jump More Than 11 Percent - www.trendingtopics.eu",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTGRzUGpIOVNvOUllVnlCTV9TNjltVjA5b2pobVFTaGx4ajFNMjZYcHBfZThOR3hzaERzOHpUajNreDNYdXowMkRzQkYwUDgya0F4bW5vdHZNY3ZDa3E4R0FjTXBTOWJ3bzFCWW5R?oc=5",
-      "source": "www.trendingtopics.eu",
-      "publishedAt": "2026-12-18T08:37:28.000Z",
-      "kind": "news",
-      "symbol": "NVDA"
-    },
-    {
-      "title": "4 Investing Goals Worth Setting Before January - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM091dnFjaTctVDZjSkoyTFpSZzFWZ1pTeFMtWng2QUtQMzg0ZFNFdTl5ZDJNZlo4VV9taGZXRW9OY1oybjN6WWNUVWEyUllndlE3YWp4OFNzY1dEN2hLWXl6RFVndW5ZNTF2U0R0QXFtSzVHNFFGR2toS1Ytdl9GeGgzdlJqOXR5WTZ0ZzIta0ZZcjA?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-18T08:30:02.000Z",
-      "kind": "news",
-      "symbol": "VOO"
-    },
-    {
-      "title": "Is Microsoft (MSFT) Fairly Valued Following Its Bosch AI Car Partnership? - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWmRVYmN0SnpHNXl0OUFTVUhWMTBWa0pZelUyMjFKY3BJTFdpVWFWcU9LYW96MUZOMmFLNWxfWjM0Zzk2MTRpVVBXM0c3OElBMzdOSXU0czJEUlEyR0RWUWIzMTRBZzZMUFJ5R1RrREZTVlEzUC1LeHA5dEM4VU1GZkF0d3ktSkFpVUk0cVpLYmVmWG1xZnRiMWZfcVAtVGVpR1NuOFktVUI1WHBNYmxqSElxTmtuMVgtS3ZxRjI4ZlJESE1leUFZ0gHMAUFVX3lxTE9aR3R0cFoxd0c4TktHOWZNRUE2WHhZbUFTRWhrcHc1M2ZUV1lnSkI4dWRmQTdBdHNhR1hnNjU0V3hqZjFBNlBWd0VtS3Zqdm1pOVBrREg0bmhXbmhLZWxlZmlKemszRDZPeTBkRVdRdFBqamRJR0dlQUVPNk9PaEJHZmxtbG41X1FTekxJM2lZMUF6N2R6Zk1qUlU4Mm5lLWVZWDdET1JjeTR3dmtNcG5uVGwteUtlZlB1cVBGZXdRYzU4WUFETkZQTS1oYg?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-18T08:15:30.000Z",
-      "kind": "news",
-      "symbol": "MSFT"
-    },
-    {
-      "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFJ4c2ViZ2RqWlZsZEZJMnNLNVI4eVdfeW93blNYN2d1X2NoWlpua2t0Z2xXeVNiUWR0N1JDT0s0X3E1ZlBjcElGTXNNQ3NMcVVIcGxQNXRnYnNwVll0V0JTQU9ob2VSX0dib2tJZXVVOWdrOVcxbWw2c2NyVGhqcGZPYlF5MEUyT1VtMV9OdXNnS3BjRUtCVHpFaks1NERsa1BkN05qaHF6MHZtMEhzWldGSTlmU2NuUkNpVQ?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-18T08:00:01.000Z",
-      "kind": "news",
-      "symbol": "NVDA"
-    },
-    {
-      "title": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
-      "source": "CoinDesk",
-      "publishedAt": "2026-12-18T07:53:11.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "Alphabet (GOOGL) Stock Could Be 48% Undervalued Following $1B Privacy Settlement - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJUSUtlQ19zTll5U1FwX1g3TG1DZ000eTIyTzlJRkN1TU5IT2JEVzR6WmlYYk1DR0ZLSS1RSE5DN0RDRDcyTlZYeEVwZEpqeTVZNlVLd2kxRzJuZDNZQ2pSVXJ4dEJ4cXY1U3FhNlpuUzJRSE04QVZGUnJDeWgtRWJHamxMU1RuLWRQX2xHYVlIYi1hYVJ0aTMtdm0tRE02WXpRN2VyckpwY1J5R01WaG9KcG8xRU5rSVgtTnZJVEZkam_SAcgBQVVfeXFMT3dybzNUTWxwMjRwUW0zQi1iUGhsaGhTMnh4TkI1ZXdqcWx2b0RfVm95UXdSc05WX1VzNElJTjIzblY4VVU0RUl0SXQ3VUp3NXh6VVIzTnBpdHZOTGxSeHk0aHg4LWxYdTltUDdCTHJpZVFwUlhXZ3k5UlFCOEFiNUpxeW9pWHRoaVNZZGR4TThoX1pHTmRrWkNDNjYyMDVLRE9jOWdPSFhlaXdhOXVLQ3VXaGREbVFEdHdFUGsyU016cm5sOFFUeXg?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-18T07:14:44.000Z",
-      "kind": "news",
-      "symbol": "GOOGL"
-    },
-    {
-      "title": "S&P gives Ethereum its strongest blockchain risk score - PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGxzMmpWT2VENzJCYlhJaVQ0VlFWY1N0UERnd0hFV0lWR3FlSnJRWENKVS1ZeWlxbS1pcVU5QVNRRHdrSW80RjZmQno2YkR4clJtUjFiZlRFUGdNVVU1RG96X0IyWFhBbDhiXzZRWS10X1ljNi1yNDlhM0FCWEtrS3czNHg2ckE?oc=5",
-      "source": "PrimeXBT",
-      "publishedAt": "2026-12-18T07:01:58.000Z",
-      "kind": "news",
-      "symbol": "ETH"
-    },
-    {
-      "title": "NYC Council Passes Delivery Protection Act Amazon Fought - Amazon.com (NASDAQ:AMZN) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkZVVVVBTGxQdTA3NG1XaVpyMlkyeC1GMV9GQ2VZaFpYVElEMVJJbUNoT295VnZ5dGZJNXp5U2lXZlZ3MVRuMTQzSUk1T2FJRWU0V1UwZnlvVEtnYkQ5SE5qemFicnczVkpvd2gwc3dvcFB3VFdmcUdZdnNlcDllenRGNS1FYjRnQ0EyQlBQVWdFQjFQRUlPbmhmT0VVNVdBRFJCMkJ5azBmUVdUY2lmVEVFODRHUm1DVWpuOVZHR25DeTQ?oc=5",
+      "title": "Dan Ives Says Nvidia's 'Jensen Scandal' Isn't Over. Huang Faces A Crucial CES 2027 Test - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnZQVGl2Wml4MGhOWmpmcUpOeV9aQXFSS005ZEl6RVhuSE5aSE5rbDJBd04tOTVVLU9rN1M0blpmYkFKcS0xaTk2eXA1eTZTcHBtWUdQQ0tKTUt1SDRWcEZzRXZIWXg4UHZQMnVCTlRmSEpOc3hORERlNG4wRDIteVNCQ2dmS0lhd01BaHpUVmdVWHRJeklCMzBLWQ?oc=5",
       "source": "Benzinga",
-      "publishedAt": "2026-12-18T06:34:40.000Z",
-      "kind": "news",
-      "symbol": "AMZN"
-    },
-    {
-      "title": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-18T06:14:00.000Z",
-      "kind": "news",
-      "symbol": "AMZN"
-    },
-    {
-      "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTJzSjhHeUJnOTRmcG9jMlM4YmNHbnY1U2tDZktGQVRPbWlnbDhCRndzb2VaUU1senloTDRSYUF3cEc5S0FIbHphY2VYV0JuLU9hZHZXTmlJQ1FtZVZESkRCS3RnVlJ6RWkzSE1Mc1RlcWdqaFpkOTB0QnAyV19XcTBRblE1djE0SEpFaFR1dHJwUXhXaC16TWln?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-18T05:54:00.000Z",
+      "publishedAt": "2026-12-18T15:59:00.000Z",
       "kind": "news",
       "symbol": "NVDA"
     },
     {
-      "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-18T05:24:00.000Z",
+      "title": "Neither MSFO nor MSFU Holds Microsoft the Way Most Investors Assume - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzl5WGMxRTdJRGFVWXFBS3B3UjRKNkxTd2hEenBITElmUG0yT0szVnVjT2hPTTR6Z1M5LTFlcy1KWm50TUFXUVNHTGh4czBTaHVEZk5FaFZsWTB1Yl9LZ1RnS19QaTBtOFcyY1ZJbGZzTktVclpqcEI1UklOODBqbTJrdlhfYkozS25vWWthNENUbjBUeDJSRkFCUG1VOWFvM3VNT21uMVZfZzNyakhsWnJhaldEZw?oc=5",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-18T15:43:00.000Z",
       "kind": "news",
-      "symbol": "NVDA"
+      "symbol": "MSFT"
     },
     {
-      "title": "Amazon.com, Inc. $AMZN Shares Sold by Douglass Winthrop Advisors LLC - InsuranceNewsNet",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmt5WXlXNTRSSExGOXlvN2s5X0QtRC1Fb0dPMnBRdjgxU1BNZkx6cWZCMDJSVV82YUhrWTJCX3hIUGNPREdaUl9KSEFYdC1RcHhlU1FUVE9NUzBrc19RdmJyRnN4cUg1NTRaQi0xTkxld1NBM3ZNQmtLZTB5Y0FjTHNuVU9kNGxPWWQ3b0c2c2pPNnJ3eElzZ3dnTlJzQzVQUkpKYkpR?oc=5",
-      "source": "InsuranceNewsNet",
-      "publishedAt": "2026-12-18T05:08:09.000Z",
-      "kind": "news",
-      "symbol": "AMZN"
-    },
-    {
-      "title": "Alphabet After The Selloff: Better AI, Still A Demanding Price (NASDAQ:GOOG) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWxvZkFkcVJqZDVtWDZZbjMxZWM5VmUtRWZhVUxvbHJIU0swSlBkTDlVSHFNUF9JWnlrZ0hkSHIyWUhQd3J2alVjTVhGMHZmaTQ1SmxRUUI0ZGlIZHRzdmdxZVZCaWVGSEtCc2lEUEYzdXhZc0pxd1JPZnZFdlpIZ2Z5eFJXclZwXzVGRjIydmkxM2d4ZkgzclBTUDI0S0dyenln?oc=5",
+      "title": "Microsoft faces near-term risk on M365 growth, but well-positioned for long term: Citi - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaW1HMHZOWHhNalAyRjdvM2w5d0w2UUFuUXBlZnZpSUJvLUhHYml0My1iLUU4VG9yXzhnMUJHN1l3VFp5TFA2SlNseE5McEEweUFHbjlKNG9HZmNaNWR3cXQ1bVViblNTSkdnQmlDZ1B0Umo3RW9IR01GSnFvbkJMTks1dEJfWXlQSzk0UEplajdnTGlCWmM0eXhBMkNMdW5kMGJWdXlPVk95aUU2eHJwVF9SdDFUSmh4WFdjY1gtaw?oc=5",
       "source": "Seeking Alpha",
-      "publishedAt": "2026-12-18T04:33:56.000Z",
+      "publishedAt": "2026-12-18T15:42:47.000Z",
       "kind": "news",
-      "symbol": "GOOGL"
+      "symbol": "MSFT"
     },
     {
-      "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3FMVDVITlFYM3VnZFdZZk41OUR3Q2xZbGl5aW14Nm5lcFZocXZiVFRpTnN2blIwc3JwYXdSMDRwR2pKbkxuWU9GLXd4NU04YXNVMHY4dmg1blFXVF9TakZobDcxa3BMenc0blRkM2QtejV4bzBVSW1ZU2hjaFA0dlpsLVJBdFVnTW42N2I0R19JLVQtX0Zac0xIRlo0SGRsdWNvSVFObHIyczVy?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-18T04:00:00.000Z",
+      "title": "Amazon Stock Just Flashed a Rare Signal That Typically Signals a Big Move Higher - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFVXTnJaUHM1Nm15ZTU4cWtkMXlTYUtOUXZON2hPZDdxSjdPZ3RMVHBMN09NbzU4Yk9PaDJYQXdDZU9td0JOT1pTN2ZqV0xHM3RXdk14a054UkFBY0pfTUNPeG0zcUpYdE1maF9LV2dFOW04emVjX3JUb09pUzhIS3dseTYtNUpsdGw3YjRtVTRocU1PdVhxMl96Q3cyX0ktMWx6VV9hUkQ4OTBZVmZRMUliaExXM2MxMF9aWktSVS1IZw?oc=5",
+      "source": "Barchart.com",
+      "publishedAt": "2026-12-18T15:42:22.000Z",
       "kind": "news",
-      "symbol": "VOO"
+      "symbol": "AMZN"
+    },
+    {
+      "title": "What's next as Ethereum holds above $1,400? - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTJKMzRUM0ZrQnZVWXJUaE1nYnpXaGFfWG13YXhuaGNieGdWT2o2MDRCTnNmU01JUzZjYUxzZkIwR3hWZElXOHBtbmREX3BhTHY4VUdaY0JTbGFkVlREUXVvcTFRaFFyMjktcVRiR0t5MkJrUUJRcE1QUS1YUlF0RV8zREJ3bGpZYV8yek1RZTV3QnZtckZzZHVpQXRJZ2F1N2VLeU91cGlFa2ZjT2h1LUh2amFHMlNjTmJiVkpNc002Y09ubkE?oc=5",
+      "source": "FXStreet",
+      "publishedAt": "2026-12-18T15:42:10.000Z",
+      "kind": "news",
+      "symbol": "ETH"
+    },
+    {
+      "title": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What's Going On? - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG9TZ21yWDg4MUhPazdidzg5T0RrX3JZM3FhdzV5Mm44eHhZNURBZW91ZHNkd3Q3WGRpMVhJUTBnbTlLVDl1SDFkUDNIYjAxWExVbGxOZjRqWDhOUEN2WmRobTZRUHpDMmJpenJqZmRqYkhNSndYeUp3ZDJaRkh1U2c2ZXdZa2pSY0J0S3dDQk5YV2QyWjQzS2VVWkpFZ1hNcTZCM2xkeUw0WUtJSnhiS1liSHdvZEZMWnhsa1BzUzl2YzRSX29aV2pR?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-18T15:41:56.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "Can Amazon Stock Gain 30% In Three Years? - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmUxWFczZVJCWTlGdE8wYTh2OXdJZmFPQnlfRHBCWFlkYnZPVkJ2aDNiM29lZ214cFYyVDhmQXVXU05KcmN0X0ZNdmtxVmxZS1kxUHFPQ3lvTW5nOWUtekhtLXhNaWVPUkZmT29yOHNES3pmR0duWDlPeFJEa3hxVGtudkV3TzVpX2p5Rk5R?oc=5",
+      "source": "Trefis",
+      "publishedAt": "2026-12-18T15:40:53.000Z",
+      "kind": "news",
+      "symbol": "AMZN"
+    },
+    {
+      "title": "D-Wave Quantum climbs 9% alongside quantum-computing peers (QBTS) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1ZfdzN1TVIyUmstR19rNjFUSGZIamhlS0t6am9qQ29KV0c0WF9CbnpBYjJ3YjVUVkZRQkxxRHgyNy1OZzc1VTJha3g2cUlkTmQ2cG1sTU5SWWZzaWNQVGlEdm5PUWllRTZEQlhRZlNHRXZadlBaQjNpcFh5YkdoQ3BIblBuYmV2WnN1T1pDbUF1dDBKUXNxUXVFMlg5emIzSWRFRHhn?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-18T15:38:41.000Z",
+      "kind": "news",
+      "symbol": "QBTS"
+    },
+    {
+      "title": "Palantir Technologies Stock (PLTR) Rises Friday; CEO Alex Karp Discusses Sovereign AI - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-18T15:34:47.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "Why is Palantir stock surging today? By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc01FOTZoOUdNRXo1ZVZNTFJzQkF1aV9fY29sZGVZTjhZd01DNnVuYWVRdXI0dnlZWHNvRUpMdS13N1lILU04TlhiNmhBRlRHQVRNc05uaWJudDhzNW5Fbmh5VC1mRTJ4UDdBZzhMX1JWMnpZVDN3dWhXTmxuby1seExGV0lvNE0zS0ZGZkFvTHFXZldIQnFwdFRXVmk?oc=5",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-18T15:34:15.000Z",
+      "kind": "news",
+      "symbol": "PLTR"
+    },
+    {
+      "title": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSXdDV0E0OHZPREdxRDJNYmZKQ2VNNENlQUY2VEFTY0FPQlZhUHdmYk1jUE5helpTT0dxQ01GTlFfV2hDSlVqaUJDQmE2bnBHdzFuMElvWGZ5dWVOcDhFSWxxeXViXzZZeTVqejZ4M0NmYldq?oc=5",
+      "source": "Crypto News",
+      "publishedAt": "2026-12-18T15:29:35.000Z",
+      "kind": "news",
+      "symbol": "ETH"
+    },
+    {
+      "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX2JoaEhuMjlRbG5xcERhN2JaV0V5Q0tQS25ycEU0UVd3U3c5d3FoajVjdExQenhnNmdMY1E5VXIzWjA5NzNtSlljQ1R3dGJjMkJncTByeXNkYzlzMWxJS2NDUndKMG51N2tjV21RVXNNWDg5LVVIa1JLcEJ2Vm1NVHlzSm9TWnBVZmh5TUNlUWlfQk1wTEVBbWkybXljNnJNaWFIX29OV2haTms1OWdURk1QWWwwTUI2Zkg1SFNZODJ3dXltcFZOWHJQcXFnLUx4Nk9QZkFYanBhQQ?oc=5",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-18T15:27:00.000Z",
+      "kind": "news",
+      "symbol": "QBTS"
+    },
+    {
+      "title": "Microsoft: A Strong Buy With A Particularly Attractive Risk-Reward Profile (Rating Upgrade) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3NyejRJMnZFWnBnWm1PdDd0dGRRN19TdTB6U1JlMHczVklmME1DcE93SUVaSm96MXJ3UUZhQm1SVDF5WjhRWVJsRmJ2eDRtMlJEMTFnZFdmTUZQeDUzRkQ5ckxEcnkyYWdsOW5IeTliTVRKRThzZFlQYndGU3h0QktvaVZJak1uVWFFSERlMUIzVEtGaHdmTGpJOVh3MDNWQlI1eDdIMHoweWFpWldkVmtFM0o?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-18T15:26:08.000Z",
+      "kind": "news",
+      "symbol": "MSFT"
+    },
+    {
+      "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN4NndLTl8wSllYRjJpMkJxd01oeHgxSDlEU180dG16eXlubVJ1eUY3TFF5b1dkb25xRU42RGl0dmVzSVN2WlF6UldVd19aY0R2b3VfYVoxX2Qyb3FjR2pGUWdPaVNfRzAxWTBsOGJBZHJSTjl0YU12NnNqRmRFbGZLcHRXMkpoUDYtLWxjNWpReXNnbmlybURNTUc?oc=5",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-18T15:20:00.000Z",
+      "kind": "news",
+      "symbol": "NVDA"
+    },
+    {
+      "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+      "source": "Barron's",
+      "publishedAt": "2026-12-18T15:16:08.000Z",
+      "kind": "news",
+      "symbol": "MSFT"
     }
   ],
   "latestFilings": [
@@ -2895,21 +3080,5 @@
       "symbol": "SOFI"
     }
   ],
-  "errors": [
-    {
-      "symbol": "PLTR",
-      "source": "news",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=Palantir%20OR%20PLTR%20stock&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "symbol": "QBTS",
-      "source": "news",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=%22D-Wave%20Quantum%22%20OR%20QBTS&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "symbol": "XRP",
-      "source": "news",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=XRP%20OR%20Ripple%20crypto%20price&hl=en-US&gl=US&ceid=US:en"
-    }
-  ]
+  "errors": []
 }
